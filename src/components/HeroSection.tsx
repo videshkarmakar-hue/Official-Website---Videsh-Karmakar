@@ -93,7 +93,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({profile}) => {
 
               <div className="absolute bottom-0 left-0 right-0 p-5 flex items-center justify-between text-xs text-[#c7c5d8]">
                 <span className="font-medium">{profile.name}</span>
-                <span className="text-[#a4a2bb]">Studio · Future Sound</span>
               </div>
             </div>
           </div>

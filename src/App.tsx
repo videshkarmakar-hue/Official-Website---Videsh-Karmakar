@@ -1,6 +1,5 @@
-import {useEffect, useMemo, useState} from 'react';
+import {useEffect, useState} from 'react';
 import {PORTFOLIO_DATA, type ArtistPortfolioData} from './data/portfolioData';
-import {collectSiteUpdates} from './lib/siteUpdates';
 import {Navbar} from './components/Navbar';
 import {HeroSection} from './components/HeroSection';
 import {SocialStrip} from './components/SocialStrip';
@@ -12,7 +11,6 @@ import {Footer} from './components/Footer';
 
 export default function App() {
   const [portfolio, setPortfolio] = useState<ArtistPortfolioData>(PORTFOLIO_DATA);
-  const siteUpdates = useMemo(() => collectSiteUpdates(portfolio), [portfolio]);
 
   useEffect(() => {
     let isMounted = true;
@@ -34,7 +32,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#0b0a12] text-[#eae9f2] selection:bg-[#a4a2bb] selection:text-[#0b0a12]">
-      <Navbar brandName={portfolio.name} updates={siteUpdates} />
+      <Navbar brandName={portfolio.name} />
 
       <main>
         <HeroSection profile={portfolio} />

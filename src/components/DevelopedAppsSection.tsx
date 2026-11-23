@@ -1,5 +1,5 @@
 import React, {useEffect, useState} from 'react';
-import {AppWindow, ArrowUpRight, Globe, X} from 'lucide-react';
+import {AppWindow, ArrowUpRight, Download, Globe, X} from 'lucide-react';
 import type {DevelopedAppSlot} from '../data/portfolioData';
 
 interface DevelopedAppsSectionProps {
@@ -36,9 +36,6 @@ export const DevelopedAppsSection: React.FC<DevelopedAppsSectionProps> = ({
             <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#eae9f2]">
               Software & Web Applications
             </h2>
-            <p className="mt-2 text-sm text-[#a4a2bb] max-w-2xl">
-              Independent Android and web applications designed and developed by Videsh Karmakar.
-            </p>
           </div>
         </div>
 
@@ -82,6 +79,18 @@ export const DevelopedAppsSection: React.FC<DevelopedAppsSectionProps> = ({
                   >
                     <Globe className="w-3.5 h-3.5" />
                     <span>Visit Website</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                ) : slot.isPopulated && slot.downloadUrl ? (
+                  <a
+                    href={slot.downloadUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    download
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#eae9f2] hover:text-[#a4a2bb] transition-colors whitespace-nowrap"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>Download APK</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 ) : (
@@ -289,6 +298,31 @@ export const DevelopedAppsSection: React.FC<DevelopedAppsSectionProps> = ({
                   </div>
                 )}
 
+                {/* Legal & Support (if present) */}
+                {selectedSlot.legalAndSupport && (
+                  <div className="pt-5 border-t border-[rgba(164,162,187,0.14)]">
+                    <h4 className="font-display text-sm font-semibold text-[#eae9f2] mb-2">
+                      Legal & Support
+                    </h4>
+                    <p className="text-xs leading-relaxed text-[#a4a2bb] mb-3">
+                      {selectedSlot.legalAndSupport.intro}
+                    </p>
+                    <ul className="space-y-2">
+                      {selectedSlot.legalAndSupport.items.map((item) => (
+                        <li
+                          key={item.title}
+                          className="text-xs leading-relaxed text-[#a4a2bb]"
+                        >
+                          <span className="font-medium text-[#eae9f2]">
+                            {item.title}
+                          </span>{' '}
+                          <span aria-hidden="true">—</span> {item.detail}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
                 {/* Disclaimer (if present) */}
                 {selectedSlot.disclaimer && (
                   <div className="pt-5 border-t border-[rgba(164,162,187,0.14)]">
@@ -313,7 +347,7 @@ export const DevelopedAppsSection: React.FC<DevelopedAppsSectionProps> = ({
                     </p>
                   </div>
 
-                  {selectedSlot.websiteUrl && (
+                  {selectedSlot.websiteUrl ? (
                     <a
                       href={selectedSlot.websiteUrl}
                       target="_blank"
@@ -324,6 +358,20 @@ export const DevelopedAppsSection: React.FC<DevelopedAppsSectionProps> = ({
                       <span>Open Website</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </a>
+                  ) : (
+                    selectedSlot.downloadUrl && (
+                      <a
+                        href={selectedSlot.downloadUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        download
+                        className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold btn-accent whitespace-nowrap shrink-0"
+                      >
+                        <Download className="w-3.5 h-3.5" />
+                        <span>Download APK</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    )
                   )}
                 </div>
               </div>

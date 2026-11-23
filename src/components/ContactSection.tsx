@@ -236,11 +236,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
                 </div>
               )}
 
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
-                <span className="text-xs text-[#a4a2bb]">
-                  Responds via {emailAddress}
-                </span>
-
+              <div className="flex flex-col sm:flex-row sm:items-center justify-end gap-4 pt-1">
                 <button
                   type="submit"
                   disabled={status === 'submitting'}

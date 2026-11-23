@@ -34,6 +34,7 @@ export interface DevelopedAppSlot {
   slotNumber: string;
   appName: string;
   websiteUrl: string;
+  downloadUrl?: string;
   description: string;
   category: string;
   isPopulated: boolean;
@@ -49,6 +50,10 @@ export interface DevelopedAppSlot {
   features?: Array<{title: string; summary: string; points: string[]}>;
   privacyNote?: string;
   privacyExcluded?: string[];
+  legalAndSupport?: {
+    intro: string;
+    items: Array<{title: string; detail: string}>;
+  };
 }
 
 export interface ArtistPortfolioData {
@@ -377,6 +382,104 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
     {
       id: 'app-slot-03',
       slotNumber: '03',
+      appName: 'Mr. PDF',
+      websiteUrl: '',
+      downloadUrl:
+        'https://github.com/videshkarmakar-hue/Mr.-PDF/releases/download/v3.1.8/app-release.apk',
+      tagline: 'A Clean Minimalist PDF Tool',
+      description:
+        'Mr. PDF is an all-in-one PDF utility application designed to make working with PDF documents simple, fast, and effortless.',
+      category: 'Android · Productivity · PDF Utilities',
+      isPopulated: true,
+      about: [
+        'Bringing multiple PDF tools together in one convenient application, Mr. PDF focuses on simplicity, productivity, and ease of use. From managing documents to performing everyday PDF tasks, everything is designed to work within a clean and intuitive environment.',
+        'Built with a minimalist approach, Mr. PDF makes handling PDF files more accessible, organized, and convenient.',
+        'Mr. PDF is built to provide a simple and convenient PDF experience without unnecessary complexity. With a focus on functionality, minimalism, and usability, Mr. PDF aims to make everyday PDF tasks easier and more efficient.',
+        'Simple. Minimal. Productive. — That philosophy guides the design and development of Mr. PDF across every interaction.',
+      ],
+      highlights: [
+        {
+          title: 'Multiple Tools. One App.',
+          detail:
+            'Brings multiple PDF utilities together in one application, creating a convenient workspace for everyday document tasks.',
+        },
+        {
+          title: 'Simple. Minimal. Productive.',
+          detail:
+            'Designed to reduce complexity and improve productivity, making PDF-related tasks easier to access and manage.',
+        },
+        {
+          title: 'Clean & Intuitive Interface',
+          detail:
+            'Helps users manage and work with PDF documents through an organized layout and effortless navigation.',
+        },
+      ],
+      appInfo: [
+        {label: 'Application', value: 'Mr. PDF'},
+        {label: 'Tagline', value: 'A Clean Minimalist PDF Tool'},
+        {label: 'Version', value: '3.1.8'},
+        {label: 'Category', value: 'Productivity · PDF Utilities'},
+        {label: 'Platform', value: 'Android'},
+        {label: 'Developed & Designed By', value: 'Videsh Karmakar'},
+        {label: 'UI/UX & Product Design', value: 'Figma & Stitch'},
+        {label: 'Copyright', value: '© 2026 Videsh Karmakar. All rights reserved.'},
+      ],
+      designNote:
+        'Simple. Minimal. Productive. Mr. PDF is built around a clean minimalist philosophy that brings everyday PDF tools together without unnecessary complexity.',
+      installationSteps: [
+        'Click the Download APK button to download Mr. PDF v3.1.8 directly.',
+        'Open the downloaded app-release.apk file on your Android device.',
+        'Confirm installation on your compatible Android device to get started.',
+      ],
+      updatesNote:
+        'Direct APK release v3.1.8 hosted via GitHub Releases.',
+      legalAndSupport: {
+        intro:
+          'Mr. PDF is committed to providing a transparent, secure, and reliable experience for every user. The following resources are available for information, assistance, and accountability:',
+        items: [
+          {
+            title: 'Privacy Policy',
+            detail:
+              'Learn how Mr. PDF collects, uses, and protects user information.',
+          },
+          {
+            title: 'Terms & Conditions',
+            detail:
+              'Review the terms governing the use of the Mr. PDF application and its services.',
+          },
+          {
+            title: 'Open Source Licenses',
+            detail:
+              'View the open-source software and components used within Mr. PDF.',
+          },
+          {
+            title: 'Third-Party Licenses',
+            detail:
+              'Review licenses and acknowledgements for third-party technologies and services.',
+          },
+          {
+            title: 'Contact Support',
+            detail:
+              'Get in touch with the Mr. PDF support team for assistance.',
+          },
+          {
+            title: 'Report a Problem',
+            detail:
+              'Report bugs, technical issues, or unexpected behavior.',
+          },
+          {
+            title: 'Copyright Information',
+            detail:
+              'View copyright notices and intellectual-property information associated with Mr. PDF.',
+          },
+        ],
+      },
+      projectStatus:
+        'Mr. PDF v3.1.8 · A Clean Minimalist PDF Tool · © 2026 Videsh Karmakar. All rights reserved.',
+    },
+    {
+      id: 'app-slot-04',
+      slotNumber: '04',
       appName: 'Naihati Nights',
       websiteUrl: 'https://naihatinights.pages.dev/',
       tagline: 'Explore the Lights. Discover the Pandals. Experience Naihati.',
@@ -444,8 +547,8 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'Naihati Nights is an evolving project dedicated to making Naihati Kali Puja exploration easier and more accessible. More features, improvements, and refinements may arrive in future releases.',
     },
     {
-      id: 'app-slot-04',
-      slotNumber: '04',
+      id: 'app-slot-05',
+      slotNumber: '05',
       appName: 'শারদ ভ্রমণ',
       websiteUrl: 'https://pujavromon.vercel.app/',
       tagline: 'Explore More. Plan Better. Celebrate Sharad.',
@@ -576,8 +679,8 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'শারদ ভ্রমণ is an evolving project. Features, destination information, and improvements may be introduced in future releases.',
     },
     {
-      id: 'app-slot-05',
-      slotNumber: '05',
+      id: 'app-slot-06',
+      slotNumber: '06',
       appName: 'V-Tune 3.0',
       websiteUrl: 'https://vtune3.ai.studio/',
       tagline: 'Music Without Limits. Built for Everyone.',
@@ -632,6 +735,6 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'Check the GitHub Releases section for new versions, improvements, and updates.',
       projectStatus:
         'V-Tune 3.0 is an evolving project. More improvements, refinements, and updates may arrive in future releases.',
-    }
-  ]
+    },
+  ],
 };
