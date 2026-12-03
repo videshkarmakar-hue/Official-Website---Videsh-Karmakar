@@ -1,0 +1,26 @@
+# Render blueprint: Node web service + persistent disk for APK uploads.
+# Deploy: Render Dashboard -> New -> Blueprint -> pick this repo (branch: main).
+services:
+  - type: web
+    name: videsh-karmakar-portfolio
+    runtime: node
+    plan: starter # disks require a paid instance type
+    region: singapore # change to oregon / frankfurt / ohio if closer to you
+    branch: main
+    buildCommand: npm ci && npm run build:all
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: portfolio-data
+      mountPath: /var/data
+      sizeGB: 1

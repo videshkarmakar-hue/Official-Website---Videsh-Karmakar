@@ -144,10 +144,10 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
       ? createPortal(
           <div
             role="status"
-            className="fixed bottom-5 right-5 z-50 w-[min(20rem,calc(100vw-2.5rem))] rounded-xl border border-[rgba(164,162,187,0.24)] bg-[#13121d] p-4 shadow-2xl"
+            className="fixed bottom-5 right-5 z-50 w-[min(20rem,calc(100vw-2.5rem))] rounded-xl border border-[rgba(216,230,243,0.24)] bg-[#111926] p-4 shadow-2xl"
           >
             <div className="flex items-start justify-between gap-3">
-              <p className="text-xs font-semibold text-[#eae9f2]">
+              <p className="text-xs font-semibold text-[#f2f8fd]">
                 {announcement.length === 1
                   ? 'New upload on the site'
                   : `${announcement.length} new uploads on the site`}
@@ -156,15 +156,15 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
                 type="button"
                 onClick={() => setAnnouncement(null)}
                 aria-label="Dismiss update notice"
-                className="rounded-md p-0.5 text-[#a4a2bb] hover:text-[#eae9f2] transition-colors"
+                className="rounded-md p-0.5 text-[#d8e6f3] hover:text-[#f2f8fd] transition-colors"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
             </div>
             <ul className="mt-2 space-y-1">
               {announcement.slice(0, 3).map((item) => (
-                <li key={item.id} className="text-[11px] leading-relaxed text-[#c7c5d8]">
-                  <span className="text-[#a4a2bb]">{UPDATE_KIND_LABEL[item.kind]}: </span>
+                <li key={item.id} className="text-[11px] leading-relaxed text-[#e5eff8]">
+                  <span className="text-[#d8e6f3]">{UPDATE_KIND_LABEL[item.kind]}: </span>
                   {item.title}
                 </li>
               ))}
@@ -172,7 +172,7 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
             <button
               type="button"
               onClick={handleOpenFromToast}
-              className="mt-3 inline-flex items-center gap-1 text-[11px] font-semibold text-[#eae9f2] hover:text-[#a4a2bb] transition-colors"
+              className="mt-3 inline-flex items-center gap-1 text-[11px] font-semibold text-[#f2f8fd] hover:text-[#d8e6f3] transition-colors"
             >
               View all updates
             </button>
@@ -191,11 +191,11 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
         aria-label={
           unread.length > 0 ? `Site updates, ${unread.length} new` : 'Site updates and uploads'
         }
-        className="relative inline-flex items-center justify-center rounded-lg border border-[rgba(164,162,187,0.22)] p-2.5 text-[#eae9f2] hover:bg-[#a4a2bb]/10 transition-colors min-h-[40px] min-w-[40px]"
+        className="relative inline-flex items-center justify-center rounded-lg border border-[rgba(216,230,243,0.22)] p-2.5 text-[#f2f8fd] hover:bg-[#d8e6f3]/10 transition-colors min-h-[40px] min-w-[40px]"
       >
         <Bell className="w-4 h-4" />
         {unread.length > 0 && (
-          <span className="absolute -top-1.5 -right-1.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[#a4a2bb] px-1 text-[10px] font-semibold text-[#0b0a12] tabular-nums">
+          <span className="absolute -top-1.5 -right-1.5 inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-[#d8e6f3] px-1 text-[10px] font-semibold text-[#0c141d] tabular-nums">
             {unread.length > 9 ? '9+' : unread.length}
           </span>
         )}
@@ -205,20 +205,20 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
         <div
           role="dialog"
           aria-label="Site updates"
-          className="absolute right-0 top-full z-50 mt-2 w-[min(21rem,calc(100vw-2.5rem))] overflow-hidden rounded-2xl border border-[rgba(164,162,187,0.24)] bg-[#13121d] shadow-2xl"
+          className="absolute right-0 top-full z-50 mt-2 w-[min(21rem,calc(100vw-2.5rem))] overflow-hidden rounded-2xl border border-[rgba(216,230,243,0.24)] bg-[#111926] shadow-2xl"
         >
-          <div className="flex items-center justify-end border-b border-[rgba(164,162,187,0.14)] px-3 py-2">
+          <div className="flex items-center justify-end border-b border-[rgba(216,230,243,0.14)] px-3 py-2">
             <button
               type="button"
               onClick={() => setOpen(false)}
               aria-label="Close updates panel"
-              className="rounded-md p-1 text-[#a4a2bb] hover:text-[#eae9f2] transition-colors"
+              className="rounded-md p-1 text-[#d8e6f3] hover:text-[#f2f8fd] transition-colors"
             >
               <X className="w-4 h-4" />
             </button>
           </div>
 
-          <ul className="max-h-[55vh] divide-y divide-[rgba(164,162,187,0.12)] overflow-y-auto">
+          <ul className="max-h-[55vh] divide-y divide-[rgba(216,230,243,0.12)] overflow-y-auto">
             {updates.map((item) => {
               const Icon = KIND_ICON[item.kind];
               return (
@@ -226,19 +226,19 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
                   <a
                     href={item.href}
                     onClick={() => setOpen(false)}
-                    className="flex gap-3 px-4 py-3 transition-colors hover:bg-[#a4a2bb]/10"
+                    className="flex gap-3 px-4 py-3 transition-colors hover:bg-[#d8e6f3]/10"
                   >
-                    <span className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[rgba(164,162,187,0.2)] bg-[#0b0a12]/60 text-[#c7c5d8]">
+                    <span className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#0c141d]/60 text-[#e5eff8]">
                       <Icon className="w-3.5 h-3.5" />
                     </span>
                     <span className="min-w-0">
                       <span className="flex flex-wrap items-center gap-2">
-                        <span className="text-xs font-semibold text-[#eae9f2]">{item.title}</span>
-                        <span className="rounded-full border border-[rgba(164,162,187,0.24)] px-1.5 py-0.5 text-[10px] text-[#a4a2bb]">
+                        <span className="text-xs font-semibold text-[#f2f8fd]">{item.title}</span>
+                        <span className="rounded-full border border-[rgba(216,230,243,0.24)] px-1.5 py-0.5 text-[10px] text-[#d8e6f3]">
                           {UPDATE_KIND_LABEL[item.kind]}
                         </span>
                       </span>
-                      <span className="mt-1 block truncate text-[11px] text-[#a4a2bb]">
+                      <span className="mt-1 block truncate text-[11px] text-[#d8e6f3]">
                         {item.meta}
                       </span>
                     </span>
@@ -248,9 +248,9 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
             })}
           </ul>
 
-          <div className="border-t border-[rgba(164,162,187,0.14)] px-4 py-3">
+          <div className="border-t border-[rgba(216,230,243,0.14)] px-4 py-3">
             {desktopAlerts ? (
-              <p className="inline-flex items-center gap-1.5 text-[11px] text-[#a4a2bb]">
+              <p className="inline-flex items-center gap-1.5 text-[11px] text-[#d8e6f3]">
                 <Check className="w-3.5 h-3.5" />
                 Desktop alerts are on for this browser
               </p>
@@ -258,13 +258,13 @@ export const UpdateNotifier: React.FC<UpdateNotifierProps> = ({updates}) => {
               <button
                 type="button"
                 onClick={handleEnableAlerts}
-                className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-[rgba(164,162,187,0.24)] px-3 py-2 text-[11px] font-semibold text-[#eae9f2] transition-colors hover:bg-[#a4a2bb]/10"
+                className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-[rgba(216,230,243,0.24)] px-3 py-2 text-[11px] font-semibold text-[#f2f8fd] transition-colors hover:bg-[#d8e6f3]/10"
               >
                 <BellRing className="w-3.5 h-3.5" />
                 Enable desktop alerts
               </button>
             )}
-            <p className="mt-2 text-[10px] leading-relaxed text-[#a4a2bb]/80">
+            <p className="mt-2 text-[10px] leading-relaxed text-[#d8e6f3]/80">
               {permissionBlocked
                 ? 'Notifications are blocked for this site. Allow them in your browser settings to turn alerts on.'
                 : 'You will be alerted when you visit and something new has been uploaded.'}

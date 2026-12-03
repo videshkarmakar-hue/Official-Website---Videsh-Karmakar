@@ -1,32 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  /* Strict two-color #A4A2B (#A4A2BB) & deep hue-matched #0B0A12 palette */
-  --tone-base: #0b0a12;
-  --tone-surface: #13121d;
-  --tone-surface-elevated: #191826;
-  --tone-accent: #a4a2bb;
-  --tone-accent-soft: #c7c5d8;
-  --tone-text-primary: #eae9f2;
-  --tone-text-secondary: #a4a2bb;
-  --tone-border: rgba(164, 162, 187, 0.18);
-  --tone-border-strong: rgba(164, 162, 187, 0.34);
+  /* Clean minimalist palette anchored on #D8E6F3 over deep #0C141D */
+  --tone-base: #0c141d;
+  --tone-surface: #111926;
+  --tone-surface-elevated: #162131;
+  --tone-accent: #d8e6f3;
+  --tone-accent-soft: #e5eff8;
+  --tone-text-primary: #f2f8fd;
+  --tone-text-secondary: #d8e6f3;
+  --tone-border: rgba(216, 230, 243, 0.18);
+  --tone-border-strong: rgba(216, 230, 243, 0.34);
 
   --gradient-canvas: radial-gradient(
     ellipse 85% 55% at 50% -10%,
-    rgba(164, 162, 187, 0.14) 0%,
-    rgba(11, 10, 18, 0) 70%
+    rgba(216, 230, 243, 0.1) 0%,
+    rgba(12, 20, 29, 0) 70%
   );
-  --gradient-accent: linear-gradient(135deg, #a4a2bb 0%, #6d6b87 100%);
+  --gradient-accent: linear-gradient(135deg, #d8e6f3 0%, #8fb3c9 100%);
   --gradient-surface: linear-gradient(
     180deg,
-    rgba(164, 162, 187, 0.08) 0%,
-    rgba(164, 162, 187, 0.02) 100%
+    rgba(216, 230, 243, 0.08) 0%,
+    rgba(216, 230, 243, 0.02) 100%
   );
   --gradient-card-hover: linear-gradient(
     135deg,
-    rgba(164, 162, 187, 0.14) 0%,
-    rgba(11, 10, 18, 0.4) 100%
+    rgba(216, 230, 243, 0.12) 0%,
+    rgba(12, 20, 29, 0.35) 100%
   );
 }
 
@@ -86,8 +86,8 @@ body {
 }
 
 .btn-accent {
-  background: linear-gradient(135deg, #a4a2bb 0%, #8684a1 100%);
-  color: #0b0a12;
+  background: linear-gradient(135deg, #d8e6f3 0%, #b3cede 100%);
+  color: #0c141d;
   transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
     opacity 160ms cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -102,7 +102,7 @@ body {
 }
 
 .btn-outline-tone {
-  background: rgba(164, 162, 187, 0.06);
+  background: rgba(216, 230, 243, 0.06);
   border: 1px solid var(--tone-border-strong);
   color: var(--tone-text-primary);
   transition: background 160ms cubic-bezier(0.16, 1, 0.3, 1),
@@ -111,7 +111,7 @@ body {
 }
 
 .btn-outline-tone:hover {
-  background: rgba(164, 162, 187, 0.14);
+  background: rgba(216, 230, 243, 0.14);
   border-color: var(--tone-accent);
   transform: translateY(-1px);
 }
@@ -135,6 +135,34 @@ body {
   .surface-panel-interactive:hover,
   .btn-accent:hover,
   .btn-outline-tone:hover {
+    transform: none;
+  }
+}
+
+/* Splash screen */
+@keyframes splash-appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes splash-loading {
+  to { left: 0; }
+}
+@keyframes apps-panel-reveal {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.apps-panel-reveal {
+  animation: apps-panel-reveal 260ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  [style*="splash-appear"],
+  [style*="splash-loading"] {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .apps-panel-reveal {
+    animation: none;
     transform: none;
   }
 }

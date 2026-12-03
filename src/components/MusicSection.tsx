@@ -42,16 +42,16 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
   return (
     <section
       id="music"
-      className="py-16 md:py-22 border-t border-[rgba(164,162,187,0.14)]"
+      className="py-16 md:py-22 border-t border-[rgba(216,230,243,0.14)]"
     >
       <div className="mx-auto max-w-[1160px] px-6">
         {/* Section Header + Interactive Genre Filter Tabs */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
-            <p className="text-xs font-medium text-[#a4a2bb] mb-3">
+            <p className="text-xs font-medium text-[#d8e6f3] mb-3">
               02. Curated Releases
             </p>
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#eae9f2]">
+            <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#f2f8fd]">
               Selected Electronic Productions
             </h2>
           </div>
@@ -59,7 +59,7 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
           <div
             role="tablist"
             aria-label="Filter music releases by genre"
-            className="flex flex-wrap items-center gap-1 p-1 rounded-lg bg-[#13121d] border border-[rgba(164,162,187,0.18)]"
+            className="flex flex-wrap items-center gap-1 p-1 rounded-lg bg-[#111926] border border-[rgba(216,230,243,0.18)]"
           >
             {GENRE_FILTERS.map((genre) => {
               const isActive = activeGenre === genre;
@@ -72,8 +72,8 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
                   onClick={() => setActiveGenre(genre)}
                   className={`px-3 py-1.5 text-xs font-medium rounded-md whitespace-nowrap shrink-0 transition-colors duration-150 ${
                     isActive
-                      ? 'bg-[#a4a2bb] text-[#0b0a12]'
-                      : 'text-[#a4a2bb] hover:text-[#eae9f2]'
+                      ? 'bg-[#d8e6f3] text-[#0c141d]'
+                      : 'text-[#d8e6f3] hover:text-[#f2f8fd]'
                   }`}
                 >
                   {genre}
@@ -86,7 +86,7 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
         {/* Releases Grid */}
         {filteredReleases.length === 0 ? (
           <div className="surface-panel rounded-xl p-10 text-center">
-            <p className="text-sm text-[#a4a2bb]">
+            <p className="text-sm text-[#d8e6f3]">
               No tracks match the selected genre filter.
             </p>
           </div>
@@ -104,7 +104,7 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
                     onClick={() => setSelectedRelease(release)}
                     className="group text-left focus:outline-none"
                   >
-                    <div className="relative aspect-square w-full overflow-hidden bg-[#13121d]">
+                    <div className="relative aspect-square w-full overflow-hidden bg-[#111926]">
                       {!hasBrokenImg ? (
                         <img
                           src={release.artworkUrl}
@@ -119,43 +119,43 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
                           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                         />
                       ) : (
-                        <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#a4a2bb]/20 to-[#0b0a12] p-6">
-                          <Disc3 className="w-9 h-9 text-[#a4a2bb] mb-2" />
-                          <span className="font-display text-sm font-medium text-[#eae9f2]">
+                        <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-[#d8e6f3]/20 to-[#0c141d] p-6">
+                          <Disc3 className="w-9 h-9 text-[#d8e6f3] mb-2" />
+                          <span className="font-display text-sm font-medium text-[#f2f8fd]">
                             {release.title}
                           </span>
                         </div>
                       )}
                       <div
                         aria-hidden="true"
-                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b0a12]/80 via-transparent to-transparent"
+                        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0c141d]/80 via-transparent to-transparent"
                       />
                     </div>
 
                     <div className="p-5 pb-3">
-                      <div className="flex items-center gap-2 text-xs text-[#a4a2bb] tabular-nums">
+                      <div className="flex items-center gap-2 text-xs text-[#d8e6f3] tabular-nums">
                         <span>{release.genre}</span>
                         <span aria-hidden="true">·</span>
                         <span>{release.year}</span>
                         <span aria-hidden="true">·</span>
                         <span>{release.duration}</span>
                       </div>
-                      <h3 className="mt-2 font-display text-lg font-semibold text-[#eae9f2] group-hover:underline underline-offset-4">
+                      <h3 className="mt-2 font-display text-lg font-semibold text-[#f2f8fd] group-hover:underline underline-offset-4">
                         {release.title}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-[#a4a2bb] line-clamp-2">
+                      <p className="mt-2 text-sm leading-relaxed text-[#d8e6f3] line-clamp-2">
                         {release.notes}
                       </p>
                     </div>
                   </button>
 
-                  <div className="px-5 py-4 mt-1 border-t border-[rgba(164,162,187,0.14)] flex items-center justify-between gap-3">
+                  <div className="px-5 py-4 mt-1 border-t border-[rgba(216,230,243,0.14)] flex items-center justify-between gap-3">
                     <div className="flex items-center gap-4">
                       <a
                         href={release.spotifyUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#eae9f2] hover:text-[#a4a2bb] transition-colors whitespace-nowrap shrink-0"
+                        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#f2f8fd] hover:text-[#d8e6f3] transition-colors whitespace-nowrap shrink-0"
                       >
                         <SpotifyIcon className="w-4 h-4" />
                         <span>Spotify</span>
@@ -164,7 +164,7 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
                         href={release.youtubeUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#a4a2bb] hover:text-[#eae9f2] transition-colors whitespace-nowrap shrink-0"
+                        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#d8e6f3] hover:text-[#f2f8fd] transition-colors whitespace-nowrap shrink-0"
                       >
                         <YouTubeIcon className="w-4 h-4" />
                         <span>YouTube</span>
@@ -174,7 +174,7 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
                     <button
                       type="button"
                       onClick={() => setSelectedRelease(release)}
-                      className="text-xs font-medium text-[#a4a2bb] hover:text-[#eae9f2] transition-colors whitespace-nowrap shrink-0"
+                      className="text-xs font-medium text-[#d8e6f3] hover:text-[#f2f8fd] transition-colors whitespace-nowrap shrink-0"
                     >
                       Details
                     </button>
@@ -186,8 +186,8 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
         )}
 
         {/* Direct Artist Catalogue Action */}
-        <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-6 border-t border-[rgba(164,162,187,0.14)]">
-          <p className="text-sm text-[#a4a2bb]">
+        <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-6 border-t border-[rgba(216,230,243,0.14)]">
+          <p className="text-sm text-[#d8e6f3]">
             Available across Spotify, YouTube, Apple Music, JioSaavn, and all major streaming platforms.
           </p>
           <a
@@ -209,13 +209,13 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
           aria-modal="true"
           aria-labelledby="release-modal-title"
           onClick={() => setSelectedRelease(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0b0a12]/85 backdrop-blur-sm p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0c141d]/85 backdrop-blur-sm p-4"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-lg rounded-2xl border border-[rgba(164,162,187,0.28)] bg-[#13121d] overflow-hidden shadow-2xl"
+            className="w-full max-w-lg rounded-2xl border border-[rgba(216,230,243,0.28)] bg-[#111926] overflow-hidden shadow-2xl"
           >
-            <div className="relative aspect-[16/10] w-full bg-[#0b0a12]">
+            <div className="relative aspect-[16/10] w-full bg-[#0c141d]">
               {!brokenImages[selectedRelease.id] ? (
                 <img
                   src={selectedRelease.artworkUrl}
@@ -224,22 +224,22 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
                   className="h-full w-full object-cover"
                 />
               ) : (
-                <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#a4a2bb]/20 to-[#0b0a12]">
-                  <Disc3 className="w-12 h-12 text-[#a4a2bb]" />
+                <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#d8e6f3]/20 to-[#0c141d]">
+                  <Disc3 className="w-12 h-12 text-[#d8e6f3]" />
                 </div>
               )}
               <button
                 type="button"
                 onClick={() => setSelectedRelease(null)}
                 aria-label="Close release details"
-                className="absolute top-3 right-3 rounded-lg bg-[#0b0a12]/80 border border-[rgba(164,162,187,0.25)] p-2 text-[#eae9f2] hover:bg-[#0b0a12] transition-colors"
+                className="absolute top-3 right-3 rounded-lg bg-[#0c141d]/80 border border-[rgba(216,230,243,0.25)] p-2 text-[#f2f8fd] hover:bg-[#0c141d] transition-colors"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
             <div className="p-6">
-              <div className="flex items-center gap-2 text-xs text-[#a4a2bb] tabular-nums">
+              <div className="flex items-center gap-2 text-xs text-[#d8e6f3] tabular-nums">
                 <span>{selectedRelease.genre}</span>
                 <span aria-hidden="true">·</span>
                 <span>{selectedRelease.year}</span>
@@ -248,14 +248,14 @@ export const MusicSection: React.FC<MusicSectionProps> = ({
               </div>
               <h3
                 id="release-modal-title"
-                className="mt-2 font-display text-2xl font-semibold text-[#eae9f2]"
+                className="mt-2 font-display text-2xl font-semibold text-[#f2f8fd]"
               >
                 {selectedRelease.title}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-[#c7c5d8]">
+              <p className="mt-3 text-sm leading-relaxed text-[#e5eff8]">
                 {selectedRelease.notes}
               </p>
-              <p className="mt-3 text-xs text-[#a4a2bb]">
+              <p className="mt-3 text-xs text-[#d8e6f3]">
                 {selectedRelease.platformSummary}
               </p>
 

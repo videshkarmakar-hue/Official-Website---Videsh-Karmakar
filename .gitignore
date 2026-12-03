@@ -1,9 +1,17 @@
 node_modules/
 build/
 dist/
+dist-server/
 coverage/
 .DS_Store
 *.log
 .env*
 !.env.example
 .vercel
+
+# Local portfolio manager state and APK uploads
+data/
+
+# Build byproduct used by the OG card renderer
+.tmp-apps.json
+

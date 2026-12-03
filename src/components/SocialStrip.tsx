@@ -18,15 +18,15 @@ export const SocialStrip: React.FC<SocialStripProps> = ({socialLinks}) => {
   const renderIcon = (id: SocialLinkItem['id']) => {
     switch (id) {
       case 'spotify':
-        return <SpotifyIcon className="w-5 h-5 text-[#a4a2bb]" />;
+        return <SpotifyIcon className="w-5 h-5 text-[#d8e6f3]" />;
       case 'youtube':
-        return <YouTubeIcon className="w-5 h-5 text-[#a4a2bb]" />;
+        return <YouTubeIcon className="w-5 h-5 text-[#d8e6f3]" />;
       case 'instagram':
-        return <InstagramIcon className="w-5 h-5 text-[#a4a2bb]" />;
+        return <InstagramIcon className="w-5 h-5 text-[#d8e6f3]" />;
       case 'facebook':
-        return <FacebookIcon className="w-5 h-5 text-[#a4a2bb]" />;
+        return <FacebookIcon className="w-5 h-5 text-[#d8e6f3]" />;
       case 'gmail':
-        return <Mail className="w-5 h-5 text-[#a4a2bb]" />;
+        return <Mail className="w-5 h-5 text-[#d8e6f3]" />;
     }
   };
 
@@ -43,13 +43,13 @@ export const SocialStrip: React.FC<SocialStripProps> = ({socialLinks}) => {
   };
 
   return (
-    <section aria-label="Official Social Channels" className="py-10 border-y border-[rgba(164,162,187,0.14)]">
+    <section aria-label="Official Social Channels" className="py-10 border-y border-[rgba(216,230,243,0.14)]">
       <div className="mx-auto max-w-[1160px] px-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
-          <h2 className="font-display text-lg font-semibold text-[#eae9f2]">
+          <h2 className="font-display text-lg font-semibold text-[#f2f8fd]">
             Official Channels
           </h2>
-          <p className="text-xs text-[#a4a2bb]">
+          <p className="text-xs text-[#d8e6f3]">
             Streaming, visual releases, social updates, and direct contact
           </p>
         </div>
@@ -65,7 +65,7 @@ export const SocialStrip: React.FC<SocialStripProps> = ({socialLinks}) => {
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2.5">
                     {renderIcon(item.id)}
-                    <span className="font-display text-sm font-semibold text-[#eae9f2]">
+                    <span className="font-display text-sm font-semibold text-[#f2f8fd]">
                       {item.label}
                     </span>
                   </div>
@@ -74,7 +74,7 @@ export const SocialStrip: React.FC<SocialStripProps> = ({socialLinks}) => {
                       type="button"
                       onClick={(e) => handleCopyEmail(e, item.handle)}
                       aria-label="Copy email address"
-                      className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-[11px] font-medium text-[#a4a2bb] hover:text-[#eae9f2] hover:bg-[#a4a2bb]/10 transition-colors"
+                      className="inline-flex items-center gap-1 rounded-md px-2 py-1 text-[11px] font-medium text-[#d8e6f3] hover:text-[#f2f8fd] hover:bg-[#d8e6f3]/10 transition-colors"
                     >
                       {copied ? (
                         <>
@@ -89,7 +89,7 @@ export const SocialStrip: React.FC<SocialStripProps> = ({socialLinks}) => {
                       )}
                     </button>
                   ) : (
-                    <ArrowUpRight className="w-4 h-4 text-[#a4a2bb]/70" />
+                    <ArrowUpRight className="w-4 h-4 text-[#d8e6f3]/70" />
                   )}
                 </div>
 
@@ -99,10 +99,10 @@ export const SocialStrip: React.FC<SocialStripProps> = ({socialLinks}) => {
                   rel={isEmail ? undefined : 'noopener noreferrer'}
                   className="group block"
                 >
-                  <div className="text-xs font-medium text-[#eae9f2] truncate group-hover:underline underline-offset-4">
+                  <div className="text-xs font-medium text-[#f2f8fd] truncate group-hover:underline underline-offset-4">
                     {item.handle}
                   </div>
-                  <div className="mt-1 text-xs text-[#a4a2bb]">
+                  <div className="mt-1 text-xs text-[#d8e6f3]">
                     {item.actionLabel}
                   </div>
                 </a>

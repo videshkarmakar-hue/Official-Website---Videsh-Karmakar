@@ -8,6 +8,7 @@ import {YouTubeShowcase} from './components/YouTubeShowcase';
 import {DevelopedAppsSection} from './components/DevelopedAppsSection';
 import {ContactSection} from './components/ContactSection';
 import {Footer} from './components/Footer';
+import {SplashScreen} from './components/SplashScreen';
 
 export default function App() {
   const [portfolio, setPortfolio] = useState<ArtistPortfolioData>(PORTFOLIO_DATA);
@@ -31,15 +32,21 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0b0a12] text-[#eae9f2] selection:bg-[#a4a2bb] selection:text-[#0b0a12]">
+    <div className="min-h-screen bg-[#0c141d] text-[#f2f8fd] selection:bg-[#d8e6f3] selection:text-[#0c141d]">
+      <SplashScreen />
       <Navbar brandName={portfolio.name} />
 
       <main>
         <HeroSection profile={portfolio} />
         <SocialStrip socialLinks={portfolio.socialLinks} />
         <BioSection profile={portfolio} />
+        <DevelopedAppsSection
+          apps={portfolio.developedApps}
+          onAppsUpdated={(apps) =>
+            setPortfolio((current) => ({...current, developedApps: apps}))
+          }
+        />
         <YouTubeShowcase youtubeChannel={portfolio.youtubeChannel} />
-        <DevelopedAppsSection apps={portfolio.developedApps} />
         <ContactSection emailAddress="videshkarmakar@gmail.com" />
       </main>
 

@@ -38,6 +38,8 @@ export interface DevelopedAppSlot {
   description: string;
   category: string;
   isPopulated: boolean;
+  /** Highlights a newly added app with a "New Added" badge. */
+  isNew?: boolean;
   tagline?: string;
   about?: string[];
   highlights?: Array<{title: string; detail: string}>;
@@ -550,7 +552,9 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
       id: 'app-slot-05',
       slotNumber: '05',
       appName: 'শারদ ভ্রমণ',
-      websiteUrl: 'https://pujavromon.vercel.app/',
+      websiteUrl: '',
+      downloadUrl:
+        'https://github.com/videshkarmakar-hue/Sharod-Vromon/releases/download/v5.1.1.28/Sharod-Vromon-5.1.1.28-debug.apk',
       tagline: 'Explore More. Plan Better. Celebrate Sharad.',
       description:
         "শারদ ভ্রমণ is a dedicated Kolkata Durga Puja Pandal Hopping & Navigation Guide, designed to make exploring the city's Durga Puja pandals easier, smarter, and more organized.",
@@ -735,6 +739,336 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'Check the GitHub Releases section for new versions, improvements, and updates.',
       projectStatus:
         'V-Tune 3.0 is an evolving project. More improvements, refinements, and updates may arrive in future releases.',
+    },
+    {
+      id: 'app-slot-07',
+      slotNumber: '07',
+      appName: "What's ME",
+      websiteUrl: '',
+      downloadUrl:
+        'https://github.com/videshkarmakar-hue/What-s-ME/releases/download/v1.0.8/app-arm64-v8a-release.apk',
+      tagline: 'Your Friends WhatsApp Status Can Save on Your Phone',
+      description:
+        "What's ME is a simple and convenient status-saving application designed to help you save your friends' WhatsApp Status updates directly to your phone. Built with a focus on simplicity, speed, and ease of use, it makes it effortless to view, download, and manage WhatsApp Status photos and videos in one convenient place.",
+      category: 'Android · Media Utility',
+      isPopulated: true,
+      about: [
+        "What's ME is built to make saving WhatsApp Status updates simple, quick, and convenient.",
+        'The application provides an easy-to-use interface where users can discover available status updates, save photos and videos directly to their device, and access their saved content whenever they want.',
+        'Designed with simplicity and usability in mind, it keeps the entire experience straightforward without unnecessary complexity.',
+        'Simple. Fast. Convenient. — That philosophy guides the design and development of What\'s ME across every interaction.',
+      ],
+      highlights: [
+        {
+          title: 'Save Status Photos',
+          detail: "Save your friends' WhatsApp Status photos directly to your phone.",
+        },
+        {
+          title: 'Save Status Videos',
+          detail: 'Keep entertaining status videos in one convenient place.',
+        },
+        {
+          title: 'Simple & Fast',
+          detail: 'A straightforward experience designed for speed and ease of use.',
+        },
+        {
+          title: 'Easy to Use',
+          detail: 'Discover available status updates and save them in just a few taps.',
+        },
+        {
+          title: 'Manage Saved Content',
+          detail: 'Access everything you have saved whenever you want.',
+        },
+        {
+          title: 'Clean Interface',
+          detail: 'An intuitive layout built around simplicity and usability.',
+        },
+      ],
+      appInfo: [
+        {label: 'Application', value: "What's ME"},
+        {label: 'Tagline', value: 'Your Friends WhatsApp Status Can Save on Your Phone'},
+        {label: 'Version', value: '1.0.8'},
+        {label: 'Platform', value: 'Android'},
+        {label: 'Developed & Designed By', value: 'Videsh Karmakar'},
+        {label: 'UI/UX & Product Design', value: 'Figma & Stitch'},
+        {label: 'Copyright', value: '© 2026 Videsh Karmakar. All rights reserved.'},
+      ],
+      designNote:
+        'Simple. Fast. Convenient. What\'s ME is built around a straightforward philosophy that makes saving WhatsApp Status updates effortless without unnecessary complexity.',
+      installationSteps: [
+        'Click the Download APK button to download What\'s ME v1.0.8 directly.',
+        'Open the downloaded app-arm64-v8a-release.apk file on your Android device.',
+        'Confirm installation on your compatible Android device to get started.',
+      ],
+      updatesNote: 'Direct APK release v1.0.8 hosted via GitHub Releases.',
+      legalAndSupport: {
+        intro:
+          "What's ME is committed to providing a transparent, secure, and reliable experience for every user. The following resources are available for information, assistance, and accountability:",
+        items: [
+          {
+            title: 'Privacy Policy',
+            detail: "Learn how What's ME handles and protects user information.",
+          },
+          {
+            title: 'Terms & Conditions',
+            detail: "Review the terms governing the use of the What's ME application and its services.",
+          },
+          {
+            title: 'Open Source Licenses',
+            detail: "View the open-source software and components used within What's ME.",
+          },
+          {
+            title: 'Third-Party Licenses',
+            detail:
+              'Review licenses and acknowledgements for third-party technologies and services.',
+          },
+          {
+            title: 'Contact Support',
+            detail: "Get in touch with the What's ME support team for assistance.",
+          },
+          {
+            title: 'Report a Problem',
+            detail: 'Report bugs, technical issues, or unexpected application behavior.',
+          },
+          {
+            title: 'Copyright Information',
+            detail:
+              "View copyright notices and intellectual-property information associated with What's ME.",
+          },
+        ],
+      },
+      projectStatus:
+        "What's ME v1.0.8 · Your Friends WhatsApp Status Can Save on Your Phone · © 2026 Videsh Karmakar. All rights reserved.",
+      disclaimer:
+        "What's ME is an independent third-party application and is not affiliated with, endorsed by, or officially connected to WhatsApp or Meta. Users are responsible for respecting the copyright, terms of service, and applicable policies of the platform and content owners. Save only content you own or have permission to save.",
+    },
+    {
+      id: 'app-slot-08',
+      slotNumber: '08',
+      appName: 'Floppy',
+      websiteUrl: '',
+      downloadUrl:
+        'https://github.com/videshkarmakar-hue/Floppy/releases/download/v3.0.3/app-arm64-v8a-release.apk',
+      tagline: 'A Clean Minimalist Next Generation File Manager',
+      description:
+        'Floppy is a modern file management application designed around a simple idea: managing files should feel effortless. Built with a focus on simplicity, organization, and performance, it provides a clean and intuitive environment to browse, manage, organize, and access files with ease.',
+      category: 'Android · File Management',
+      isPopulated: true,
+      about: [
+        'Floppy is built to deliver a modern file management experience without unnecessary complexity.',
+        'The product combines a clean visual language with intuitive navigation, allowing users to browse, organize, and manage their files through a simple and streamlined interface.',
+        'From everyday file operations to effortless folder navigation, Floppy aims to make file management feel more natural and accessible.',
+        'Clean. Minimal. Efficient. — That philosophy guides the design and development of Floppy across every interaction.',
+      ],
+      highlights: [
+        {
+          title: 'Clean & Minimal',
+          detail: 'A focused visual language that keeps file management simple and uncluttered.',
+        },
+        {
+          title: 'Intuitive Navigation',
+          detail: 'Browse folders and files through a natural, straightforward structure.',
+        },
+        {
+          title: 'Effortless Organization',
+          detail: 'Organize and manage your digital files with minimal steps.',
+        },
+        {
+          title: 'Performance Focused',
+          detail: 'Designed to feel fast, focused, and responsive in everyday use.',
+        },
+        {
+          title: 'Everyday File Operations',
+          detail: 'Handle routine file tasks in one streamlined environment.',
+        },
+        {
+          title: 'Modern Experience',
+          detail: 'A next-generation file manager built around usability and clarity.',
+        },
+      ],
+      appInfo: [
+        {label: 'Application', value: 'Floppy'},
+        {label: 'Tagline', value: 'A Clean Minimalist Next Generation File Manager'},
+        {label: 'Version', value: '3.0.3'},
+        {label: 'Platform', value: 'Android'},
+        {label: 'iOS', value: 'Coming Soon'},
+        {label: 'Developed & Designed By', value: 'Videsh Karmakar'},
+        {label: 'UI/UX & Product Design', value: 'Figma & Stitch'},
+        {label: 'Copyright', value: '© 2026 Videsh Karmakar. All rights reserved.'},
+      ],
+      designNote:
+        'Clean. Minimal. Efficient. Floppy is built around a modern design philosophy that makes browsing, organizing, and managing files feel effortless.',
+      installationSteps: [
+        'Click the Download APK button to download Floppy v3.0.3 directly.',
+        'Open the downloaded app-arm64-v8a-release.apk file on your Android device.',
+        'Confirm installation on your compatible Android device to get started.',
+      ],
+      updatesNote:
+        'Direct APK release v3.0.3 hosted via GitHub Releases. iOS support is planned as Coming Soon.',
+      legalAndSupport: {
+        intro:
+          'Floppy is committed to providing a transparent, secure, and reliable experience for every user. The following resources are available for information, assistance, and accountability:',
+        items: [
+          {
+            title: 'Privacy Policy',
+            detail: 'Learn how Floppy collects, uses, and protects user information.',
+          },
+          {
+            title: 'Terms & Conditions',
+            detail: 'Review the terms governing the use of the Floppy application and services.',
+          },
+          {
+            title: 'Open Source Licenses',
+            detail: 'View the open-source software and components used within Floppy.',
+          },
+          {
+            title: 'Third-Party Licenses',
+            detail:
+              'Review licenses and acknowledgements for third-party technologies and services.',
+          },
+          {
+            title: 'Contact Support',
+            detail: 'Get in touch with the Floppy support team for assistance.',
+          },
+          {
+            title: 'Report a Problem',
+            detail: 'Report bugs, technical issues, or unexpected behavior.',
+          },
+          {
+            title: 'Copyright Information',
+            detail:
+              'View copyright notices and intellectual-property information associated with Floppy.',
+          },
+        ],
+      },
+      projectStatus:
+        'Floppy v3.0.3 · A Clean Minimalist Next Generation File Manager · © 2026 Videsh Karmakar. All rights reserved.',
+    },
+    {
+      id: 'app-slot-09',
+      slotNumber: '09',
+      appName: 'Imvory',
+      websiteUrl: '',
+      downloadUrl:
+        'https://github.com/videshkarmakar-hue/Imvory/releases/download/v2.0.5.0/imvory-2.0.0.0-foss-arm64-v8a-debug.apk',
+      tagline: 'All-in-One Image & PDF Editing Studio',
+      description:
+        'Imvory is an all-in-one Image and PDF Editing application designed to bring powerful editing capabilities, flexible customization, and multiple creative tools together in one convenient platform.',
+      category: 'Android · Image & PDF Editor',
+      isPopulated: true,
+      isNew: true,
+      about: [
+        'With Imvory, you can edit images and PDF documents using thousands of possible editing options, all from a single application. Whether you want to make quick image adjustments, customize visual content, modify PDF documents, or manage your creative editing workflow, Imvory provides a unified environment to get things done.',
+        'No need to switch between multiple applications for different editing tasks. Imvory brings your image and PDF editing experience together.',
+        'Imvory is built around one simple idea: Thousands of editing possibilities. One powerful application. From everyday image editing to document customization, Imvory aims to make creative and document editing more accessible, convenient, and efficient.',
+        "Designed with versatility in mind, Imvory brings multiple editing possibilities into one application, helping users complete different editing tasks without unnecessary complexity. Whether you're a casual user, student, content creator, designer, or someone who frequently works with digital documents, Imvory is designed to be your everyday editing companion.",
+        'Imvory — Edit More. Create Freely. Everything in One Place.',
+      ],
+      highlights: [
+        {
+          title: 'All-in-One',
+          detail: 'Image and PDF editing in one application.',
+        },
+        {
+          title: 'Versatility',
+          detail: 'Multiple editing possibilities in a single workspace.',
+        },
+        {
+          title: 'Creativity',
+          detail: 'Flexible image customization for different creative needs.',
+        },
+        {
+          title: 'Productivity',
+          detail: 'A convenient editing workflow without switching apps.',
+        },
+        {
+          title: 'Accessibility',
+          detail: 'Designed for everyday editing tasks.',
+        },
+        {
+          title: 'Convenience',
+          detail: 'Multiple tools under one roof.',
+        },
+      ],
+      features: [
+        {
+          title: 'Advanced Image Editing',
+          summary: 'Edit images with multiple customization options.',
+          points: [
+            'Explore different image editing possibilities.',
+            'Customize images according to your creative needs.',
+            'Make visual adjustments with the available editing tools.',
+            'Work with images in one convenient environment.',
+          ],
+        },
+        {
+          title: 'Powerful PDF Editing',
+          summary: 'Edit PDF documents using the available editing options.',
+          points: [
+            'Customize PDF content and document elements.',
+            'Work with PDF files in a unified editing environment.',
+            'Manage everyday PDF editing tasks.',
+            'Access multiple PDF customization possibilities.',
+          ],
+        },
+        {
+          title: 'Multiple Editing Options',
+          summary: 'Thousands of possible image and PDF editing combinations.',
+          points: [
+            'Multiple editing possibilities in one application.',
+            'Flexible editing experience.',
+            'Creative customization options.',
+            'Convenient access to different editing tools.',
+          ],
+        },
+        {
+          title: 'All-in-One Experience',
+          summary: 'Image and PDF editing in one application.',
+          points: [
+            'No need to depend on multiple editing applications for supported tasks.',
+            'A unified workspace for different editing requirements.',
+            'A convenient and accessible editing workflow.',
+          ],
+        },
+        {
+          title: 'User-Friendly Experience',
+          summary: 'Simple, organized, and built for everyday use.',
+          points: [
+            'Simple and accessible application experience.',
+            'Organized editing workflow.',
+            'Designed for convenient everyday use.',
+            'Focused on functionality and usability.',
+          ],
+        },
+      ],
+      appInfo: [
+        {label: 'Application', value: 'Imvory'},
+        {label: 'Tagline', value: 'All-in-One Image & PDF Editing Studio'},
+        {label: 'Category', value: 'Image & PDF Editor'},
+        {label: 'Platform', value: 'Android'},
+        {label: 'Primary Purpose', value: 'Image and PDF Editing'},
+        {label: 'Editing Experience', value: 'Multiple Editable Options'},
+        {label: 'Application Type', value: 'All-in-One Editing Solution'},
+        {label: 'Repository', value: 'Imvory'},
+        {label: 'Developed & Maintained By', value: 'Videsh Karmakar'},
+      ],
+      designNote:
+        'One App. Thousands of Editing Possibilities. Edit Images. Customize PDFs. Create Without Limits. Imvory is built around making image and PDF editing more convenient, accessible, and versatile.',
+      installationSteps: [
+        'Visit the Imvory GitHub Releases.',
+        'Find the latest available release.',
+        'Download the available APK file.',
+        'Install the APK on your Android device.',
+        'Open Imvory and explore its editing capabilities.',
+      ],
+      updatesNote:
+        'Always download the latest stable release for the newest available improvements and features. Future updates may include additional image editing capabilities, more PDF editing options, improved performance, an enhanced interface, new customization features, bug fixes, and additional productivity tools.',
+      privacyNote:
+        'Your privacy matters. Imvory aims to provide a convenient editing experience while respecting user privacy. For details about permissions, data handling, storage, and privacy practices, refer to the application implementation and official privacy documentation.',
+      disclaimer:
+        'Android may ask you to allow installation from unknown sources when installing an APK downloaded from GitHub. Feature availability depends on the installed application version. The licensing terms of Imvory are determined by the license included in the repository — review the LICENSE file before redistributing or modifying the project.',
+      projectStatus:
+        'Imvory v2.0.5.0 · One App. Thousands of Editing Possibilities. · Developed & Maintained by Videsh Karmakar.',
     },
   ],
 };
