@@ -956,7 +956,6 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'Imvory is an all-in-one Image and PDF Editing application designed to bring powerful editing capabilities, flexible customization, and multiple creative tools together in one convenient platform.',
       category: 'Android · Image & PDF Editor',
       isPopulated: true,
-      isNew: true,
       about: [
         'With Imvory, you can edit images and PDF documents using thousands of possible editing options, all from a single application. Whether you want to make quick image adjustments, customize visual content, modify PDF documents, or manage your creative editing workflow, Imvory provides a unified environment to get things done.',
         'No need to switch between multiple applications for different editing tasks. Imvory brings your image and PDF editing experience together.',
@@ -1069,6 +1068,117 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'Android may ask you to allow installation from unknown sources when installing an APK downloaded from GitHub. Feature availability depends on the installed application version. The licensing terms of Imvory are determined by the license included in the repository — review the LICENSE file before redistributing or modifying the project.',
       projectStatus:
         'Imvory v2.0.5.0 · One App. Thousands of Editing Possibilities. · Developed & Maintained by Videsh Karmakar.',
+    },
+    {
+      id: 'app-slot-10',
+      slotNumber: '10',
+      appName: 'CINÉRA',
+      websiteUrl: 'https://cinera-videsh.vercel.app/',
+      tagline: 'Your Ultimate World of Entertainment',
+      description:
+        'CINÉRA is an all-in-one digital entertainment destination designed to bring movies, web series, live television, sports and offline entertainment together in one seamless platform.',
+      category: 'Web · Entertainment Streaming',
+      isPopulated: true,
+      isNew: true,
+      about: [
+        'Welcome to CINÉRA, an all-in-one digital entertainment destination designed to bring movies, web series, live television, sports and offline entertainment together in one seamless platform.',
+        "Experience entertainment without boundaries. Explore an extensive collection of movies and series, enjoy live television, follow exciting sports entertainment, and download your favorite movies and series to enjoy later, even when you're offline.",
+        'With a modern interface, convenient navigation and an immersive streaming experience, CINÉRA makes discovering and enjoying entertainment easier than ever.',
+        'Our vision is to bring different forms of digital entertainment together under one roof. We believe entertainment should be convenient, accessible and enjoyable. From cinematic masterpieces to engaging web series, live television and thrilling sports entertainment, CINÉRA aims to make every viewing moment special.',
+        'Entertainment, Reimagined. One Platform. Multiple Experiences. Endless Entertainment.',
+        'CINÉRA — Stream · Discover · Download · Enjoy. Your Entertainment. Your Choice. Your CINÉRA.',
+      ],
+      highlights: [
+        {
+          title: 'Movies Collection',
+          detail:
+            'Discover movies across different genres, categories and languages. Explore cinematic experiences and find something exciting to watch.',
+        },
+        {
+          title: 'Web Series & TV Shows',
+          detail:
+            'Enjoy engaging stories, entertaining series and episodic content, all in one place.',
+        },
+        {
+          title: 'Live Television',
+          detail:
+            'Watch available live TV channels and stay connected with your favorite television entertainment.',
+        },
+        {
+          title: 'Live Sports',
+          detail:
+            'Experience the excitement of sports entertainment with available live sports coverage and programming.',
+        },
+        {
+          title: 'Download & Watch Offline',
+          detail:
+            'Download your favorite movies and series (where supported) and enjoy your selected entertainment anytime, without requiring an active internet connection.',
+        },
+        {
+          title: 'Free Streaming Experience',
+          detail:
+            'Explore available entertainment without subscription fees, making your viewing experience more accessible.',
+        },
+        {
+          title: 'Modern User Interface',
+          detail:
+            'Enjoy a clean, elegant and user-friendly interface designed for smooth navigation and convenient content discovery.',
+        },
+      ],
+      features: [
+        {
+          title: 'Movies & Series Library',
+          summary: 'A wide collection of movies, web series and TV shows in one place.',
+          points: [
+            'Discover movies across different genres, categories and languages',
+            'Enjoy engaging stories, entertaining series and episodic content',
+            'Find something exciting to watch from a growing collection',
+          ],
+        },
+        {
+          title: 'Live Television & Sports',
+          summary: 'Stay connected with live TV channels and sports entertainment.',
+          points: [
+            'Watch available live TV channels',
+            'Follow available live sports coverage and programming',
+            'Experience different forms of entertainment under one roof',
+          ],
+        },
+        {
+          title: 'Download & Watch Offline',
+          summary: 'Keep your favorite entertainment available wherever you go.',
+          points: [
+            'Download your favorite movies and series where supported',
+            'Enjoy selected entertainment anytime without an active internet connection',
+            'Take your entertainment with you on the move',
+          ],
+        },
+        {
+          title: 'Modern Streaming Experience',
+          summary: 'A clean, elegant and immersive way to discover entertainment.',
+          points: [
+            'Modern user interface designed for smooth navigation',
+            'Convenient content discovery across movies, series, live TV and sports',
+            'Free streaming experience without subscription fees',
+          ],
+        },
+      ],
+      appInfo: [
+        {label: 'Application', value: 'CINÉRA'},
+        {label: 'Tagline', value: 'Your Ultimate World of Entertainment'},
+        {label: 'Category', value: 'Entertainment Streaming'},
+        {label: 'Platform', value: 'Web'},
+        {label: 'Content', value: 'Movies · Web Series · Live TV · Sports'},
+        {label: 'Offline Viewing', value: 'Download & Watch Offline (where supported)'},
+        {label: 'Access', value: 'Free Streaming Experience'},
+        {label: 'Developed & Designed By', value: 'Videsh Karmakar'},
+      ],
+      designNote:
+        'CINÉRA is built around the idea of bringing movies, web series, live television, sports and offline entertainment together under one roof, with a clean, modern interface designed for effortless discovery and viewing.',
+      projectStatus:
+        'CINÉRA is an evolving project. New movies, series, live channels, sports coverage and platform improvements may arrive over time.',
+      disclaimer:
+        'CINÉRA is an independent entertainment platform. Content availability, live channel access, sports coverage and offline downloads may vary and depend on the sources and regions supported by the platform.',
     },
   ],
 };
