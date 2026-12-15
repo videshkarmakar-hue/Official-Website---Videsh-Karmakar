@@ -746,7 +746,7 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
       appName: "What's ME",
       websiteUrl: '',
       downloadUrl:
-        'https://github.com/videshkarmakar-hue/What-s-ME/releases/download/v1.0.8/app-arm64-v8a-release.apk',
+        'https://github.com/videshkarmakar-hue/What-s-ME/releases/download/v1.0.14/What-s-ME-v1.0.14-release.apk',
       tagline: 'Your Friends WhatsApp Status Can Save on Your Phone',
       description:
         "What's ME is a simple and convenient status-saving application designed to help you save your friends' WhatsApp Status updates directly to your phone. Built with a focus on simplicity, speed, and ease of use, it makes it effortless to view, download, and manage WhatsApp Status photos and videos in one convenient place.",
@@ -796,11 +796,11 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
       designNote:
         'Simple. Fast. Convenient. What\'s ME is built around a straightforward philosophy that makes saving WhatsApp Status updates effortless without unnecessary complexity.',
       installationSteps: [
-        'Click the Download APK button to download What\'s ME v1.0.8 directly.',
-        'Open the downloaded app-arm64-v8a-release.apk file on your Android device.',
+        'Click the Download APK button to download What\'s ME v1.0.14 directly.',
+        'Open the downloaded What-s-ME-v1.0.14-release.apk file on your Android device.',
         'Confirm installation on your compatible Android device to get started.',
       ],
-      updatesNote: 'Direct APK release v1.0.8 hosted via GitHub Releases.',
+      updatesNote: 'Direct APK release v1.0.14 hosted via GitHub Releases.',
       legalAndSupport: {
         intro:
           "What's ME is committed to providing a transparent, secure, and reliable experience for every user. The following resources are available for information, assistance, and accountability:",
@@ -838,7 +838,7 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         ],
       },
       projectStatus:
-        "What's ME v1.0.8 · Your Friends WhatsApp Status Can Save on Your Phone · © 2026 Videsh Karmakar. All rights reserved.",
+        "What's ME v1.0.14 · Your Friends WhatsApp Status Can Save on Your Phone · © 2026 Videsh Karmakar. All rights reserved.",
       disclaimer:
         "What's ME is an independent third-party application and is not affiliated with, endorsed by, or officially connected to WhatsApp or Meta. Users are responsible for respecting the copyright, terms of service, and applicable policies of the platform and content owners. Save only content you own or have permission to save.",
     },
@@ -848,7 +848,7 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
       appName: 'Floppy',
       websiteUrl: '',
       downloadUrl:
-        'https://github.com/videshkarmakar-hue/Floppy/releases/download/v3.0.3/app-arm64-v8a-release.apk',
+        'https://github.com/videshkarmakar-hue/Floppy/releases/download/v3.0.3/What-s-ME-v1.0.14-release.apk',
       tagline: 'A Clean Minimalist Next Generation File Manager',
       description:
         'Floppy is a modern file management application designed around a simple idea: managing files should feel effortless. Built with a focus on simplicity, organization, and performance, it provides a clean and intuitive environment to browse, manage, organize, and access files with ease.',
@@ -900,7 +900,7 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'Clean. Minimal. Efficient. Floppy is built around a modern design philosophy that makes browsing, organizing, and managing files feel effortless.',
       installationSteps: [
         'Click the Download APK button to download Floppy v3.0.3 directly.',
-        'Open the downloaded app-arm64-v8a-release.apk file on your Android device.',
+        'Open the downloaded What-s-ME-v1.0.14-release.apk file on your Android device.',
         'Confirm installation on your compatible Android device to get started.',
       ],
       updatesNote:
