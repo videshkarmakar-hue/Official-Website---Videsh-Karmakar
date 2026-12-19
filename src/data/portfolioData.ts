@@ -272,39 +272,74 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
     {
       id: 'app-slot-01',
       slotNumber: '01',
-      appName: 'DOOM Music',
-      websiteUrl: 'https://doom-music.vercel.app/',
-      tagline: 'Music Without Limits',
+      appName: 'MELOFY',
+      websiteUrl: '',
+      downloadUrl:
+        'https://github.com/videshkarmakar-hue/MELOFY/releases/download/v2.0.14/MELOFY-debug-2.0.14.apk',
+      tagline: 'Music, Simplified.',
       description:
-        'DOOM is a lightweight, modern music streaming application designed to deliver a premium music-listening experience without demanding powerful hardware. An excellent alternative to Spotify Premium and YouTube Music Premium, DOOM focuses on performance, simplicity, and accessibility — making music streaming enjoyable even on low-end devices.',
-      category: 'Web · Music Streaming',
+        'MELOFY is a modern music streaming experience designed for music lovers who appreciate simplicity, elegance, and uninterrupted musical enjoyment. Built as a clean alternative to Spotify and YouTube Music, it focuses on smooth navigation and a distraction-free listening environment.',
+      category: 'Android · Music Streaming',
       isPopulated: true,
+      isNew: true,
       about: [
-        'DOOM is a lightweight, modern music streaming application designed to deliver a premium music-listening experience without demanding powerful hardware.',
-        'An excellent alternative to Spotify Premium and YouTube Music Premium, DOOM focuses on performance, simplicity, and accessibility — making music streaming enjoyable even on low-end devices.',
-        "Our mission is simple: Make premium music streaming accessible to everyone, regardless of their device's hardware capabilities. DOOM isn't just another music player — it's an attempt to redefine lightweight music streaming with a focus on speed, simplicity, and user experience.",
-        '"Premium music experience. Minimal resource consumption. No hardware limitations."',
-        'DOOM — Feel the Music. Not the Hardware.',
+        'Welcome to MELOFY, a modern music streaming experience designed for music lovers who appreciate simplicity, elegance, and uninterrupted musical enjoyment.',
+        'MELOFY brings a fresh approach to music streaming with a clean, minimalist interface and a thoughtfully designed listening experience. Built for those who want an alternative to traditional music streaming platforms like Spotify and YouTube Music, MELOFY focuses on simplicity, smooth navigation, and a distraction-free musical environment.',
+        'Discover music, explore different sounds, enjoy your favourite tracks, and make every listening moment more meaningful — all through one beautifully designed application.',
+        'At MELOFY, we believe music deserves an experience as beautiful as the sound itself.',
+        'Our philosophy is simple: remove unnecessary complexity, embrace minimalist design, and make music the center of everything. We aim to create a comfortable and enjoyable space where discovering and listening to music feels effortless.',
+        'Whether you are enjoying your favorite songs, discovering new music, or simply looking for a cleaner alternative to conventional streaming platforms, MELOFY is designed to make every listening session special.',
+        'MELOFY — Feel the Music. Embrace the Simplicity.',
+        'Listen. Discover. Feel.',
       ],
       highlights: [
-        {title: 'Premium Music Experience', detail: 'Enjoy a smooth and immersive music-listening experience.'},
-        {title: 'Lightweight & Fast', detail: 'Optimized for low-end devices with limited hardware resources.'},
-        {title: 'Low-End Device Friendly', detail: 'Designed to run smoothly without consuming excessive system resources.'},
-        {title: 'Modern UI', detail: 'Clean, intuitive, and visually appealing interface.'},
-        {title: 'Performance Optimized', detail: 'Focused on efficient resource usage and responsive navigation.'},
-        {title: 'Music Discovery', detail: 'Explore and enjoy your favorite music in one place.'},
-        {title: 'Accessible Experience', detail: 'Aiming to make premium-style music streaming accessible to everyone.'},
+        {
+          title: 'Minimalist Design',
+          detail: 'Experience a clean, modern, and visually elegant interface.',
+        },
+        {
+          title: 'Music Streaming',
+          detail: 'Discover and enjoy music through a convenient streaming experience.',
+        },
+        {
+          title: 'Seamless Navigation',
+          detail: 'Explore your music with simple, intuitive, and smooth navigation.',
+        },
+        {
+          title: 'Personal Music Experience',
+          detail: 'Enjoy your favorite tracks and create a listening experience that reflects your taste.',
+        },
+        {
+          title: 'Clean Listening Environment',
+          detail: 'A thoughtfully designed interface that keeps your focus on the music.',
+        },
+        {
+          title: 'Modern User Experience',
+          detail: 'Enjoy an elegant combination of simplicity, performance, and usability.',
+        },
+        {
+          title: 'Spotify & YouTube Music Alternative',
+          detail: 'Experience a different approach to everyday music streaming.',
+        },
       ],
       appInfo: [
-        {label: 'Application', value: 'DOOM Music'},
-        {label: 'Platform', value: 'Web'},
+        {label: 'Application', value: 'MELOFY'},
+        {label: 'Tagline', value: 'Music, Simplified.'},
+        {label: 'Version', value: '2.0.14'},
+        {label: 'Platform', value: 'Android'},
         {label: 'Developer', value: 'Videsh Karmakar'},
         {label: 'UI/UX Design', value: 'Figma & Stitch'},
       ],
       designNote:
-        'DOOM is built around the idea of combining thoughtful product design with lightweight performance to deliver a premium music experience to everyone.',
+        'MELOFY is built around the idea of making music the center of everything — removing unnecessary complexity and embracing minimalist design for a clean, effortless listening experience.',
+      installationSteps: [
+        'Click the Download APK button to download MELOFY v2.0.14 directly.',
+        'Open the downloaded MELOFY-debug-2.0.14.apk file on your Android device.',
+        'Confirm installation on your compatible Android device to get started.',
+      ],
+      updatesNote: 'Direct APK release v2.0.14 hosted via GitHub Releases.',
       projectStatus:
-        'DOOM is an evolving project. More improvements, refinements, and updates may arrive in future releases.',
+        'MELOFY is an evolving project. New features, refinements, and updates may arrive in future releases.',
     },
     {
       id: 'app-slot-02',
@@ -1079,7 +1114,6 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'CINÉRA is an all-in-one digital entertainment destination designed to bring movies, web series, live television, sports and offline entertainment together in one seamless platform.',
       category: 'Web · Entertainment Streaming',
       isPopulated: true,
-      isNew: true,
       about: [
         'Welcome to CINÉRA, an all-in-one digital entertainment destination designed to bring movies, web series, live television, sports and offline entertainment together in one seamless platform.',
         "Experience entertainment without boundaries. Explore an extensive collection of movies and series, enjoy live television, follow exciting sports entertainment, and download your favorite movies and series to enjoy later, even when you're offline.",
