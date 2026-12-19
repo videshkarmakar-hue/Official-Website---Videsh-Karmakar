@@ -219,7 +219,7 @@ const appSharePage = (app: DevelopedAppSlot) => {
   const body = trimmed || `${app.appName} by Videsh Karmakar.`;
   const url = `${SITE_URL}/apps/${slug}`;
   const ownImage = path.join(DIST_DIR, 'og', 'apps', `${slug}.jpg`);
-  const image = `${SITE_URL}${fs.existsSync(ownImage) ? `/og/apps/${slug}.jpg` : '/og-image.jpg'}`;
+  const image = `${SITE_URL}${fs.existsSync(ownImage) ? `/og/apps/${slug}.jpg` : '/og-image.jpg?v=3'}`;
 
   let html = template;
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(title)}</title>`);
@@ -232,6 +232,7 @@ const appSharePage = (app: DevelopedAppSlot) => {
   html = setMetaTag(html, 'property', 'og:description', body);
   html = setMetaTag(html, 'property', 'og:url', url);
   html = setMetaTag(html, 'property', 'og:image', image);
+  html = setMetaTag(html, 'property', 'og:image:secure_url', image);
   html = setMetaTag(html, 'property', 'og:image:type', 'image/jpeg');
   html = setMetaTag(html, 'property', 'og:image:alt', title);
   html = setMetaTag(html, 'name', 'twitter:title', title);

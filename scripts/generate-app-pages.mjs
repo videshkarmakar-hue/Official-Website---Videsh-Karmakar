@@ -111,7 +111,7 @@ for (const app of apps) {
   const url = `${SITE_URL}/apps/${slug}`;
   const imagePath = `/og/apps/${slug}.jpg`;
   const hasImage = await exists(path.join(root, 'public', imagePath));
-  const image = `${SITE_URL}${hasImage ? imagePath : '/og-image.jpg'}`;
+  const image = `${SITE_URL}${hasImage ? imagePath : '/og-image.jpg?v=3'}`;
 
   let html = template;
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(title)}</title>`);
@@ -124,6 +124,7 @@ for (const app of apps) {
   html = setMeta(html, 'property', 'og:description', description);
   html = setMeta(html, 'property', 'og:url', url);
   html = setMeta(html, 'property', 'og:image', image);
+  html = setMeta(html, 'property', 'og:image:secure_url', image);
   html = setMeta(html, 'property', 'og:image:alt', title);
   html = setMeta(html, 'property', 'og:image:type', 'image/jpeg');
   html = setMeta(html, 'name', 'twitter:title', title);
