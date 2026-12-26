@@ -28,7 +28,7 @@ export const SplashScreen: React.FC = () => {
 
   return (
     <div
-      className="fixed inset-0 z-[99999] flex flex-col items-center justify-center bg-[#0D0D0D] transition-[opacity,visibility] duration-[650ms] ease-out"
+      className="fixed inset-0 z-[99999] flex items-center justify-center overflow-y-auto bg-[#0D0D0D] transition-[opacity,visibility] duration-[650ms] ease-out"
       style={{
         opacity: hidden ? 0 : 1,
         visibility: hidden ? 'hidden' : 'visible',
@@ -37,7 +37,7 @@ export const SplashScreen: React.FC = () => {
       aria-hidden={hidden}
     >
       <div
-        className="flex flex-col items-center px-6 text-center"
+        className="flex w-full max-w-3xl flex-col items-center gap-8 px-4 py-8 text-center"
         style={{animation: 'splash-appear 1s ease both'}}
       >
         <img
@@ -46,22 +46,41 @@ export const SplashScreen: React.FC = () => {
           width={1734}
           height={907}
           referrerPolicy="no-referrer"
-          className="h-auto w-[1734px] max-w-full rounded-2xl"
+          className="block h-auto w-full max-w-[1734px] rounded-lg"
         />
 
+        <div className="flex flex-col items-center gap-2">
+          <div className="flex flex-col items-center gap-1">
+            <p className="font-brand text-xl font-semibold tracking-tight text-[#F2F2F2]">
+              Videsh Karmakar
+            </p>
+            <p className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-[#A8A8A8]">
+              Official Website
+            </p>
+          </div>
+
+          <h1 className="font-display pt-2 text-[32px] leading-[36px] tracking-[0.25px] text-balance text-[#F2F2F2] uppercase md:text-[72px] md:leading-[74px] md:tracking-[0.5px]">
+            Beyond the music.
+          </h1>
+
+          <p className="font-brand text-base leading-6 text-pretty text-[#A8A8A8]">
+            &ldquo;Elegance in Every Experience.&rdquo;
+          </p>
+        </div>
+
         <div
-          className="relative mt-8 h-px w-24 overflow-hidden bg-[rgba(255,255,255,0.14)]"
-          aria-hidden="true"
+          className="relative h-0.5 w-24 overflow-hidden rounded-full bg-[rgba(255,255,255,0.14)]"
+          role="progressbar"
+          aria-valuenow={65}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-label="Loading official website"
         >
           <span
-            className="absolute left-[-100%] top-0 h-full w-full bg-[#F2F2F2]"
+            className="absolute left-[-100%] top-0 h-full w-full rounded-full bg-[#F2F2F2]"
             style={{animation: 'splash-loading 2.8s ease-in-out forwards'}}
           />
         </div>
-      </div>
-
-      <div className="absolute bottom-8 font-mono text-[10px] tracking-[0.06em] text-[#707070]">
-        Official website
       </div>
     </div>
   );
