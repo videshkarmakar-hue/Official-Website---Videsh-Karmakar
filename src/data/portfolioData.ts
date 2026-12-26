@@ -879,7 +879,7 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
       appName: 'Floppy',
       websiteUrl: '',
       downloadUrl:
-        'https://github.com/videshkarmakar-hue/Floppy/releases/download/v3.0.3/What-s-ME-v1.0.14-release.apk',
+        'https://github.com/videshkarmakar-hue/Floppy/releases/download/v3.0.3/app-arm64-v8a-release.apk',
       tagline: 'A Clean Minimalist Next Generation File Manager',
       description:
         'Floppy is a modern file management application designed around a simple idea: managing files should feel effortless. Built with a focus on simplicity, organization, and performance, it provides a clean and intuitive environment to browse, manage, organize, and access files with ease.',
@@ -931,7 +931,7 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
         'Clean. Minimal. Efficient. Floppy is built around a modern design philosophy that makes browsing, organizing, and managing files feel effortless.',
       installationSteps: [
         'Click the Download APK button to download Floppy v3.0.3 directly.',
-        'Open the downloaded What-s-ME-v1.0.14-release.apk file on your Android device.',
+        'Open the downloaded app-arm64-v8a-release.apk file on your Android device.',
         'Confirm installation on your compatible Android device to get started.',
       ],
       updatesNote:
