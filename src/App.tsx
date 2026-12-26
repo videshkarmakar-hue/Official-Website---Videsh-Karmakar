@@ -32,7 +32,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0c141d] text-[#f2f8fd] selection:bg-[#d8e6f3] selection:text-[#0c141d]">
+    <div className="min-h-screen bg-[#0D0D0D] text-[#F2F2F2] selection:bg-[#F2F2F2] selection:text-[#0D0D0D]">
       <SplashScreen />
       <Navbar brandName={portfolio.name} />
 

@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-import {AlertCircle, Check, Copy, Mail, Send} from 'lucide-react';
+import {AlertCircle, Check, Copy, Send} from 'lucide-react';
 
 interface ContactSectionProps {
   emailAddress: string;
@@ -11,6 +11,9 @@ const INQUIRY_TOPICS = [
   'App & Web Project',
   'General Inquiry',
 ];
+
+const fieldClass =
+  'w-full rounded-xl border border-[rgba(255,255,255,0.14)] bg-[#0D0D0D] px-4 py-3 text-sm text-[#F2F2F2] placeholder:text-[#707070]/70 transition-colors focus:border-[#F2F2F2] focus:outline-none';
 
 export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) => {
   const [name, setName] = useState('');
@@ -71,74 +74,62 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
   return (
     <section
       id="contact"
-      className="py-16 md:py-22 border-t border-[rgba(216,230,243,0.14)]"
+      className="border-t border-[rgba(255,255,255,0.09)] py-20 md:py-28"
     >
-      <div className="mx-auto max-w-[1160px] px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
-          {/* Left Column: Direct Gmail Details */}
-          <div className="lg:col-span-5 flex flex-col justify-between">
-            <div>
-              <p className="text-xs font-medium text-[#d8e6f3] mb-3">
-                04. Direct Contact
-              </p>
-              <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#f2f8fd]">
-                Collaborations & Inquiries
-              </h2>
-              <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#d8e6f3]">
-                Reach out directly for music collaborations, licensing, visual sound design, or software inquiries.
-              </p>
+      <div className="mx-auto max-w-[1200px] px-6">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="flex flex-col lg:col-span-5">
+            <p className="eyebrow">
+              <span className="text-[#F2F2F2]">04</span> / Contact
+            </p>
+            <h2 className="mt-4 font-display text-[clamp(2.25rem,4.4vw,3.5rem)] leading-[0.98] text-[#F2F2F2]">
+              Collaborations &amp; Inquiries
+            </h2>
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-[#A8A8A8] sm:text-base">
+              Reach out directly for music collaborations, licensing, visual sound design, or software inquiries.
+            </p>
 
-              <div className="mt-8 surface-panel rounded-2xl p-5">
-                <div className="flex items-center justify-between gap-3">
-                  <div className="flex items-center gap-2.5">
-                    <Mail className="w-4 h-4 text-[#d8e6f3]" />
-                    <span className="text-xs font-medium text-[#d8e6f3]">
-                      Direct Gmail
-                    </span>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={handleCopy}
-                    className="inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-medium text-[#f2f8fd] hover:bg-[#d8e6f3]/10 transition-colors"
-                  >
-                    {copiedEmail ? (
-                      <>
-                        <Check className="w-3.5 h-3.5" />
-                        <span>Copied</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="w-3.5 h-3.5" />
-                        <span>Copy</span>
-                      </>
-                    )}
-                  </button>
-                </div>
-
-                <a
-                  href={`mailto:${emailAddress}`}
-                  className="mt-3 block font-display text-base font-semibold text-[#f2f8fd] hover:underline underline-offset-4 break-all"
+            <div className="mt-9 border-t border-[rgba(255,255,255,0.09)] pt-6">
+              <div className="flex items-center justify-between gap-3">
+                <span className="eyebrow">Direct Gmail</span>
+                <button
+                  type="button"
+                  onClick={handleCopy}
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[#707070] transition-colors hover:text-[#F2F2F2]"
                 >
-                  {emailAddress}
-                </a>
+                  {copiedEmail ? (
+                    <>
+                      <Check className="w-3.5 h-3.5" />
+                      <span>Copied</span>
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="w-3.5 h-3.5" />
+                      <span>Copy</span>
+                    </>
+                  )}
+                </button>
               </div>
+
+              <a
+                href={`mailto:${emailAddress}`}
+                className="mt-3 block break-all text-lg font-medium text-[#F2F2F2] transition-colors hover:text-[#F2F2F2]"
+              >
+                {emailAddress}
+              </a>
             </div>
           </div>
 
-          {/* Right Column: Reactive Node.js Contact Form */}
           <div className="lg:col-span-7">
             <form
               onSubmit={handleSubmit}
               noValidate
-              className="surface-panel rounded-2xl p-6 sm:p-8 space-y-5"
+              className="surface-panel space-y-5 rounded-2xl p-6 sm:p-8"
             >
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div>
-                  <label
-                    htmlFor="contact-name"
-                    className="block text-xs font-medium text-[#d8e6f3] mb-2"
-                  >
-                    Your Name
+                  <label htmlFor="contact-name" className="eyebrow mb-2 block">
+                    Your name
                   </label>
                   <input
                     id="contact-name"
@@ -147,16 +138,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Alex Mercer"
-                    className="w-full rounded-lg border border-[rgba(216,230,243,0.22)] bg-[#0c141d] px-3.5 py-2.5 text-sm text-[#f2f8fd] placeholder-[#d8e6f3]/45 focus:border-[#d8e6f3] focus:outline-none"
+                    className={fieldClass}
                   />
                 </div>
 
                 <div>
-                  <label
-                    htmlFor="contact-email"
-                    className="block text-xs font-medium text-[#d8e6f3] mb-2"
-                  >
-                    Email Address
+                  <label htmlFor="contact-email" className="eyebrow mb-2 block">
+                    Email address
                   </label>
                   <input
                     id="contact-email"
@@ -165,23 +153,20 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full rounded-lg border border-[rgba(216,230,243,0.22)] bg-[#0c141d] px-3.5 py-2.5 text-sm text-[#f2f8fd] placeholder-[#d8e6f3]/45 focus:border-[#d8e6f3] focus:outline-none"
+                    className={fieldClass}
                   />
                 </div>
               </div>
 
               <div>
-                <label
-                  htmlFor="contact-topic"
-                  className="block text-xs font-medium text-[#d8e6f3] mb-2"
-                >
-                  Inquiry Topic
+                <label htmlFor="contact-topic" className="eyebrow mb-2 block">
+                  Inquiry topic
                 </label>
                 <select
                   id="contact-topic"
                   value={topic}
                   onChange={(e) => setTopic(e.target.value)}
-                  className="w-full rounded-lg border border-[rgba(216,230,243,0.22)] bg-[#0c141d] px-3.5 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                  className={fieldClass}
                 >
                   {INQUIRY_TOPICS.map((item) => (
                     <option key={item} value={item}>
@@ -192,10 +177,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
               </div>
 
               <div>
-                <label
-                  htmlFor="contact-message"
-                  className="block text-xs font-medium text-[#d8e6f3] mb-2"
-                >
+                <label htmlFor="contact-message" className="eyebrow mb-2 block">
                   Message
                 </label>
                 <textarea
@@ -204,17 +186,17 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
                   required
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  placeholder="Share details about your track, event, or project..."
-                  className="w-full rounded-lg border border-[rgba(216,230,243,0.22)] bg-[#0c141d] px-3.5 py-2.5 text-sm text-[#f2f8fd] placeholder-[#d8e6f3]/45 focus:border-[#d8e6f3] focus:outline-none resize-y"
+                  placeholder="Share details about your track, event, or project"
+                  className={`${fieldClass} resize-y`}
                 />
               </div>
 
               {status === 'error' && (
                 <div
                   role="alert"
-                  className="flex items-start gap-2.5 rounded-lg border border-[rgba(216,230,243,0.38)] bg-[#d8e6f3]/10 px-4 py-3 text-xs text-[#f2f8fd]"
+                  className="flex items-start gap-2.5 rounded-xl border border-[rgba(229,72,77,0.4)] bg-[rgba(229,72,77,0.08)] px-4 py-3 text-xs text-[#F2F2F2]"
                 >
-                  <AlertCircle className="w-4 h-4 shrink-0 text-[#d8e6f3] mt-0.5" />
+                  <AlertCircle className="mt-0.5 w-4 h-4 shrink-0 text-[#E5484D]" />
                   <span>{feedback}</span>
                 </div>
               )}
@@ -222,13 +204,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
               {status === 'success' && (
                 <div
                   role="status"
-                  className="flex items-start gap-2.5 rounded-lg border border-[rgba(216,230,243,0.38)] bg-[#d8e6f3]/14 px-4 py-3 text-xs text-[#f2f8fd]"
+                  className="flex items-start gap-2.5 rounded-xl border border-[rgba(255,255,255,0.4)] bg-[rgba(255,255,255,0.08)] px-4 py-3 text-xs text-[#F2F2F2]"
                 >
-                  <Check className="w-4 h-4 shrink-0 text-[#f2f8fd] mt-0.5" />
+                  <Check className="mt-0.5 w-4 h-4 shrink-0 text-[#F2F2F2]" />
                   <div>
                     <span>{feedback}</span>
                     {receiptId && (
-                      <span className="block mt-1 text-[#d8e6f3] tabular-nums">
+                      <span className="mt-1 block font-mono text-[11px] text-[#F2F2F2] tabular-nums">
                         Reference: {receiptId}
                       </span>
                     )}
@@ -236,15 +218,15 @@ export const ContactSection: React.FC<ContactSectionProps> = ({emailAddress}) =>
                 </div>
               )}
 
-              <div className="flex flex-col sm:flex-row sm:items-center justify-end gap-4 pt-1">
+              <div className="flex justify-end pt-1">
                 <button
                   type="submit"
                   disabled={status === 'submitting'}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold btn-accent disabled:opacity-60 whitespace-nowrap shrink-0 min-h-[44px]"
+                  className="btn-pill btn-pill--primary disabled:opacity-60"
                 >
-                  <Send className="w-4 h-4" />
-                  <span>
-                    {status === 'submitting' ? 'Sending...' : 'Send Message'}
+                  <span>{status === 'submitting' ? 'Sending...' : 'Send message'}</span>
+                  <span className="arrow-disc">
+                    <Send className="w-3.5 h-3.5" aria-hidden="true" />
                   </span>
                 </button>
               </div>

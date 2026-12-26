@@ -1,5 +1,5 @@
 import React, {useState} from 'react';
-import {Menu, X} from 'lucide-react';
+import {ArrowUpRight, Menu, X} from 'lucide-react';
 
 interface NavbarProps {
   brandName: string;
@@ -22,60 +22,69 @@ export const Navbar: React.FC<NavbarProps> = ({brandName}) => {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[rgba(216,230,243,0.16)] bg-[#0c141d]/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-[1160px] items-center justify-between gap-8 px-6 py-4">
-        {/* Zone 1: Single-line Brand Wordmark */}
+    <header className="sticky top-0 z-40 border-b border-[rgba(255,255,255,0.08)] bg-[#0D0D0D]/85 backdrop-blur-md">
+      <div className="mx-auto flex h-16 max-w-[1280px] items-center justify-between gap-6 px-6">
         <a
           href="#top"
-          className="font-display text-lg font-semibold tracking-tight text-[#f2f8fd] whitespace-nowrap shrink-0 transition-opacity hover:opacity-85"
+          className="flex shrink-0 items-center gap-2.5 whitespace-nowrap transition-opacity hover:opacity-80"
+          aria-label={brandName}
         >
-          {brandName}
+          <svg
+            viewBox="0 0 24 24"
+            className="h-7 w-7 text-[#F2F2F2]"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.3"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9.2" />
+            <circle cx="12" cy="12" r="3.2" />
+            <circle cx="12" cy="12" r="0.9" fill="currentColor" stroke="none" />
+          </svg>
+          <span className="hidden font-brand text-[13px] font-semibold uppercase tracking-[0.04em] text-[#F2F2F2] sm:inline">
+            {brandName}
+          </span>
         </a>
 
-        {/* Zone 2: 5 concise single-line text links */}
-        <nav aria-label="Primary" className="hidden md:flex items-center gap-7">
+        <nav aria-label="Primary" className="hidden items-center gap-2 md:flex">
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => handleNavClick(link.href)}
-              className="text-sm font-medium text-[#d8e6f3] hover:text-[#f2f8fd] whitespace-nowrap shrink-0 transition-colors duration-150 py-1 border-b border-transparent hover:border-[#d8e6f3]/60"
+              className="rounded-full border border-[rgba(255,255,255,0.16)] px-4 py-1.5 text-xs font-medium text-[#A8A8A8] transition-colors duration-150 hover:border-[rgba(255,255,255,0.45)] hover:text-[#F2F2F2]"
             >
               {link.label}
             </a>
           ))}
         </nav>
 
-        {/* Zone 3: 1 Primary Action + Mobile Trigger */}
-        <div className="flex items-center gap-3 shrink-0">
-          <a
-            href="#contact"
-            className="hidden sm:inline-flex items-center justify-center rounded-lg px-4 py-2 text-xs font-semibold btn-accent whitespace-nowrap shrink-0 min-h-[40px]"
-          >
-            Get in Touch
+        <div className="flex shrink-0 items-center gap-3">
+          <a href="#contact" className="btn-pill btn-pill--sm hidden sm:inline-flex">
+            <span>Get in touch</span>
+            <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
           </a>
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-            className="md:hidden inline-flex items-center justify-center rounded-lg border border-[rgba(216,230,243,0.22)] p-2.5 text-[#f2f8fd] hover:bg-[#d8e6f3]/10 transition-colors min-h-[44px] min-w-[44px]"
+            className="icon-circle h-10 w-10 md:hidden"
           >
-            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            {mobileOpen ? <X className="w-[18px] h-[18px]" /> : <Menu className="w-[18px] h-[18px]" />}
           </button>
         </div>
       </div>
 
-      {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-[rgba(216,230,243,0.16)] bg-[#0c141d] px-6 py-4">
-          <nav aria-label="Mobile Navigation" className="flex flex-col gap-2">
+        <div className="border-t border-[rgba(255,255,255,0.08)] bg-[#0D0D0D] px-6 py-4 md:hidden">
+          <nav aria-label="Mobile Navigation" className="flex flex-col">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className="py-2.5 text-sm font-medium text-[#d8e6f3] hover:text-[#f2f8fd] transition-colors"
+                className="border-b border-[rgba(255,255,255,0.06)] py-3 text-sm font-medium text-[#A8A8A8] transition-colors hover:text-[#F2F2F2]"
               >
                 {link.label}
               </a>
@@ -83,9 +92,10 @@ export const Navbar: React.FC<NavbarProps> = ({brandName}) => {
             <a
               href="#contact"
               onClick={() => handleNavClick('#contact')}
-              className="mt-2 inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-sm font-semibold btn-accent"
+              className="btn-pill mt-4 justify-between self-start"
             >
-              Get in Touch
+              <span>Get in touch</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </a>
           </nav>
         </div>

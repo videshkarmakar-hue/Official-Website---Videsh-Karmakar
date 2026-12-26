@@ -266,12 +266,12 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
         className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left rounded-2xl"
       >
         <span>
-          <span className="block text-sm font-medium text-[#f2f8fd]">Upcoming APK</span>
-          <span className="mt-1 block text-xs text-[#d8e6f3]">
+          <span className="block text-sm font-medium text-[#F2F2F2]">Upcoming APK</span>
+          <span className="mt-1 block text-xs text-[#F2F2F2]">
             Publish a new build, or replace the APK on an existing app
           </span>
         </span>
-        <span className="flex items-center gap-2 shrink-0 text-xs text-[#d8e6f3]">
+        <span className="flex items-center gap-2 shrink-0 text-xs text-[#F2F2F2]">
           {expanded ? 'Close' : 'Open'}
           <ChevronDown
             aria-hidden="true"
@@ -285,14 +285,14 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
       {expanded && (
         <div
           id="upcoming-apk-panel"
-          className="border-t border-[rgba(216,230,243,0.14)] px-5 py-5"
+          className="border-t border-[rgba(255,255,255,0.14)] px-5 py-5"
         >
           {authState === 'checking' && (
-            <p className="text-xs text-[#d8e6f3]">Checking access…</p>
+            <p className="text-xs text-[#F2F2F2]">Checking access…</p>
           )}
 
           {authState === 'unavailable' && (
-            <p className="text-xs leading-relaxed text-[#d8e6f3]">
+            <p className="text-xs leading-relaxed text-[#F2F2F2]">
               Uploads need the Node.js server. This static deployment can show the
               portfolio, but it cannot store app changes or APK files.
             </p>
@@ -300,7 +300,7 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
 
           {authState === 'noOwner' && (
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <p className="text-xs leading-relaxed text-[#d8e6f3]">
+              <p className="text-xs leading-relaxed text-[#F2F2F2]">
                 Create an owner passcode first, then uploads unlock here.
               </p>
               <button
@@ -316,20 +316,20 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
           {authState === 'locked' && (
             <div className="max-w-sm space-y-3">
               <label className="block">
-                <span className="text-xs font-medium text-[#e5eff8]">Owner passcode</span>
+                <span className="text-xs font-medium text-[#A8A8A8]">Owner passcode</span>
                 <input
                   type="password"
                   value={passcode}
                   onChange={(e) => setPasscode(e.target.value)}
                   autoComplete="current-password"
-                  className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                  className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                 />
               </label>
               <button
                 type="button"
                 disabled={busy}
                 onClick={() => void unlock()}
-                className="inline-flex items-center justify-center rounded-lg px-3 py-2 text-xs font-semibold btn-accent disabled:opacity-60"
+                className="inline-flex items-center justify-center rounded-lg px-3 py-2 text-xs font-medium btn-accent disabled:opacity-60"
               >
                 Unlock
               </button>
@@ -339,11 +339,11 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
           {authState === 'ready' && (
             <div className="space-y-4">
               <label className="block max-w-sm">
-                <span className="text-xs font-medium text-[#e5eff8]">App</span>
+                <span className="text-xs font-medium text-[#A8A8A8]">App</span>
                 <select
                   value={targetId}
                   onChange={(e) => selectTarget(e.target.value)}
-                  className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                  className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                 >
                   <option value="new">New app</option>
                   {apps.map((app) => (
@@ -356,35 +356,35 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <label className="block">
-                  <span className="text-xs font-medium text-[#e5eff8]">App name</span>
+                  <span className="text-xs font-medium text-[#A8A8A8]">App name</span>
                   <input
                     value={appName}
                     onChange={(e) => setAppName(e.target.value)}
-                    className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                    className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                   />
                 </label>
                 <label className="block">
-                  <span className="text-xs font-medium text-[#e5eff8]">Website</span>
+                  <span className="text-xs font-medium text-[#A8A8A8]">Website</span>
                   <input
                     value={website}
                     onChange={(e) => setWebsite(e.target.value)}
                     placeholder="https://…"
-                    className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                    className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                   />
                 </label>
               </div>
 
               <label className="block">
-                <span className="text-xs font-medium text-[#e5eff8]">App info</span>
+                <span className="text-xs font-medium text-[#A8A8A8]">App info</span>
                 <textarea
                   value={appInfo}
                   onChange={(e) => setAppInfo(e.target.value)}
                   rows={3}
-                  className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none resize-y"
+                  className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none resize-y"
                 />
               </label>
 
-              <div className="rounded-lg border border-[rgba(216,230,243,0.16)] bg-[#111926]/60 p-4">
+              <div className="rounded-lg border border-[rgba(255,255,255,0.16)] bg-[#121212]/60 p-4">
                 <button
                   type="button"
                   role="switch"
@@ -395,19 +395,19 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
                   <span
                     className={`flex h-5 w-9 items-center rounded-full border transition-colors duration-150 ${
                       directDownload
-                        ? 'border-transparent bg-[#d8e6f3]'
-                        : 'border-[rgba(216,230,243,0.3)] bg-transparent'
+                        ? 'border-transparent bg-[#F2F2F2]'
+                        : 'border-[rgba(255,255,255,0.3)] bg-transparent'
                     }`}
                   >
                     <span
                       className={`h-3.5 w-3.5 rounded-full transition-transform duration-150 ${
                         directDownload
-                          ? 'translate-x-[18px] bg-[#0c141d]'
-                          : 'translate-x-[3px] bg-[#d8e6f3]'
+                          ? 'translate-x-[18px] bg-[#0D0D0D]'
+                          : 'translate-x-[3px] bg-[#F2F2F2]'
                       }`}
                     />
                   </span>
-                  <span className="text-xs font-medium text-[#e5eff8]">
+                  <span className="text-xs font-medium text-[#A8A8A8]">
                     Direct download available
                   </span>
                 </button>
@@ -419,10 +419,10 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
                       type="file"
                       accept=".apk,application/vnd.android.package-archive"
                       onChange={(e) => setApkFile(e.target.files?.[0] || null)}
-                      className="block w-full text-xs text-[#e5eff8] file:mr-3 file:rounded-md file:border file:border-[rgba(216,230,243,0.24)] file:bg-transparent file:px-3 file:py-2 file:text-xs file:text-[#f2f8fd]"
+                      className="block w-full text-xs text-[#A8A8A8] file:mr-3 file:rounded-md file:border file:border-[rgba(255,255,255,0.24)] file:bg-transparent file:px-3 file:py-2 file:text-xs file:text-[#F2F2F2]"
                     />
                     {selected?.downloadUrl && !apkFile && (
-                      <span className="text-[11px] text-[#d8e6f3] shrink-0">
+                      <span className="text-[11px] text-[#F2F2F2] shrink-0">
                         Keeps the current APK
                       </span>
                     )}
@@ -433,10 +433,10 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
               {message && (
                 <p
                   className={`flex items-center gap-1.5 text-xs ${
-                    failed ? 'text-[#e5eff8]' : 'text-[#f2f8fd]'
+                    failed ? 'text-[#A8A8A8]' : 'text-[#F2F2F2]'
                   }`}
                 >
-                  {!failed && <Check className="w-3.5 h-3.5 text-[#d8e6f3]" aria-hidden="true" />}
+                  {!failed && <Check className="w-3.5 h-3.5 text-[#F2F2F2]" aria-hidden="true" />}
                   {message}
                 </p>
               )}
@@ -446,7 +446,7 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
                   type="button"
                   disabled={busy}
                   onClick={() => void publish()}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold btn-accent disabled:opacity-60"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-xs font-medium btn-accent disabled:opacity-60"
                 >
                   <Upload className="w-3.5 h-3.5" aria-hidden="true" />
                   {targetId === 'new' ? 'Publish app' : 'Update app'}
@@ -455,7 +455,7 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
                   type="button"
                   disabled={busy}
                   onClick={resetForm}
-                  className="text-xs text-[#d8e6f3] hover:text-[#f2f8fd] transition-colors"
+                  className="text-xs text-[#F2F2F2] hover:text-[#F2F2F2] transition-colors"
                 >
                   Clear
                 </button>
@@ -464,7 +464,7 @@ export const UpcomingApkUploader: React.FC<UpcomingApkUploaderProps> = ({
           )}
 
           {message && authState !== 'ready' && (
-            <p className="mt-3 text-xs text-[#e5eff8]">{message}</p>
+            <p className="mt-3 text-xs text-[#A8A8A8]">{message}</p>
           )}
         </div>
       )}

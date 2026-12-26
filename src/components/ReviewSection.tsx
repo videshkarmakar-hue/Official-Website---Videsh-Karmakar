@@ -1,3 +1,4 @@
+import {Star} from 'lucide-react';
 import React from 'react';
 
 interface Review {
@@ -53,19 +54,19 @@ export const ReviewSection: React.FC<ReviewSectionProps> = ({
   return (
     <section
       id="reviews"
-      className="py-16 md:py-22 border-t border-[rgba(216,230,243,0.14)]"
+      className="py-16 md:py-22 border-t border-[rgba(255,255,255,0.14)]"
     >
       <div className="mx-auto max-w-[1160px] px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           {/* Section Header */}
           <div className="lg:col-span-6">
-            <p className="text-xs font-medium text-[#d8e6f3] mb-3">
+            <p className="text-xs font-medium text-[#F2F2F2] mb-3">
               05. Client Reviews
             </p>
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#f2f8fd]">
+            <h2 className="font-display text-2xl sm:text-3xl font-medium tracking-tight text-[#F2F2F2]">
               What People Say
             </h2>
-            <p className="mt-2 text-sm text-[#d8e6f3] max-w-2xl">
+            <p className="mt-2 text-sm text-[#F2F2F2] max-w-2xl">
               Feedback from clients and collaborators who've worked with Videsh Karmakar.
             </p>
           </div>
@@ -80,33 +81,28 @@ export const ReviewSection: React.FC<ReviewSectionProps> = ({
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-3">
-                      <span className="text-xs font-medium text-[#d8e6f3]">
+                      <span className="text-xs font-medium text-[#F2F2F2]">
                         {review.author}
                       </span>
-                      <span className="text-xs text-[#d8e6f3]/50">{review.role}</span>
+                      <span className="text-xs text-[#F2F2F2]/50">{review.role}</span>
                     </div>
                     <div className="flex gap-1">
                       {Array.from({ length: review.rating }, (_, i) => (
-                        <span
-                          key={i}
-                          className="text-yellow-500 text-xs"
-                        >
-                          ⭐
-                        </span>
+                        <Star key={i} className="w-3.5 h-3.5 fill-current text-[#F2F2F2]" aria-hidden="true" />
                       ))}
                     </div>
                   </div>
 
-                  <h3 className="font-display text-lg font-semibold text-[#f2f8fd] mb-2">
+                  <h3 className="font-display text-lg font-medium text-[#F2F2F2] mb-2">
                     {review.title}
                   </h3>
 
-                  <p className="text-sm leading-relaxed text-[#e5eff8] mb-6">
+                  <p className="text-sm leading-relaxed text-[#A8A8A8] mb-6">
                     {review.content}
                   </p>
 
                   <div className="flex items-center justify-between">
-                    <span className="text-xs text-[#d8e6f3]">
+                    <span className="text-xs text-[#F2F2F2]">
                       {review.date}
                     </span>
                   </div>

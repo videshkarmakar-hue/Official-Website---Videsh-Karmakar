@@ -11,14 +11,14 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({name, socialLinks}) => {
   return (
-    <footer className="border-t border-[rgba(216,230,243,0.16)] py-10">
-      <div className="mx-auto max-w-[1160px] px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+    <footer className="border-t border-[rgba(255,255,255,0.09)] py-10">
+      <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-6 px-6 sm:flex-row sm:items-center">
         <div>
-          <span className="font-display text-sm font-semibold text-[#f2f8fd]">
+          <span className="font-brand text-xs font-semibold uppercase tracking-[0.04em] text-[#F2F2F2]">
             {name}
           </span>
-          <p className="mt-1 text-xs text-[#d8e6f3]">
-            © {new Date().getFullYear()} {name}. Electronic Music Producer & Developer.
+          <p className="mt-2 text-xs text-[#707070]">
+            © {new Date().getFullYear()} {name}. Electronic music producer and developer.
           </p>
         </div>
 
@@ -29,14 +29,14 @@ export const Footer: React.FC<FooterProps> = ({name, socialLinks}) => {
               href={item.url}
               target={item.id === 'gmail' ? undefined : '_blank'}
               rel={item.id === 'gmail' ? undefined : 'noopener noreferrer'}
-              className="text-xs font-medium text-[#d8e6f3] hover:text-[#f2f8fd] transition-colors whitespace-nowrap"
+              className="whitespace-nowrap text-xs font-medium text-[#707070] transition-colors hover:text-[#F2F2F2]"
             >
               {item.label}
             </a>
           ))}
           <a
             href="#top"
-            className="text-xs font-medium text-[#f2f8fd] hover:text-[#d8e6f3] transition-colors whitespace-nowrap"
+            className="whitespace-nowrap text-xs font-medium text-[#A8A8A8] transition-colors hover:text-[#F2F2F2]"
           >
             Back to top
           </a>
@@ -51,7 +51,7 @@ export const Footer: React.FC<FooterProps> = ({name, socialLinks}) => {
               window.dispatchEvent(new Event(OWNER_TOOLS_EVENT));
               document.getElementById('apps')?.scrollIntoView({behavior: 'smooth', block: 'start'});
             }}
-            className="text-[11px] text-[rgba(216,230,243,0.45)] hover:text-[#d8e6f3] transition-colors whitespace-nowrap"
+            className="whitespace-nowrap text-[11px] text-[#707070]/60 transition-colors hover:text-[#707070]"
             aria-label="Owner access"
           >
             Owner

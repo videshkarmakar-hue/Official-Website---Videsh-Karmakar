@@ -341,22 +341,22 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
       aria-modal="true"
       aria-labelledby="manage-apps-title"
       onClick={onClose}
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#0c141d]/85 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#0D0D0D]/85 backdrop-blur-sm p-4"
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-5xl max-h-[90vh] overflow-hidden rounded-2xl border border-[rgba(216,230,243,0.28)] bg-[#111926] shadow-2xl"
+        className="w-full max-w-5xl max-h-[90vh] overflow-hidden rounded-2xl border border-[rgba(255,255,255,0.28)] bg-[#121212]"
       >
-        <div className="flex items-start justify-between gap-4 px-6 py-5 border-b border-[rgba(216,230,243,0.14)]">
+        <div className="flex items-start justify-between gap-4 px-6 py-5 border-b border-[rgba(255,255,255,0.14)]">
           <div>
-            <p className="text-xs font-medium text-[#d8e6f3]">Owner management</p>
+            <p className="text-xs font-medium text-[#F2F2F2]">Owner management</p>
             <h3
               id="manage-apps-title"
-              className="mt-1 font-display text-xl font-semibold text-[#f2f8fd]"
+              className="mt-1 font-display text-xl font-medium text-[#F2F2F2]"
             >
               Manage developed apps
             </h3>
-            <p className="mt-1 text-sm text-[#d8e6f3]">
+            <p className="mt-1 text-sm text-[#F2F2F2]">
               Update app entries and APK download links stored by the Node.js server.
             </p>
           </div>
@@ -364,7 +364,7 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
             type="button"
             onClick={onClose}
             aria-label="Close manage apps dialog"
-            className="rounded-lg border border-[rgba(216,230,243,0.22)] p-2 text-[#f2f8fd] hover:bg-[#d8e6f3]/10 transition-colors"
+            className="rounded-lg border border-[rgba(255,255,255,0.22)] p-2 text-[#F2F2F2] hover:bg-[#F2F2F2]/10 transition-colors"
           >
             <X className="w-4 h-4" />
           </button>
@@ -372,15 +372,15 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
 
         <div className="overflow-y-auto max-h-[calc(90vh-88px)] p-6">
           {view === 'loading' && (
-            <p className="text-sm text-[#d8e6f3]">Checking management status…</p>
+            <p className="text-sm text-[#F2F2F2]">Checking management status…</p>
           )}
 
           {view === 'unavailable' && (
-            <div className="rounded-xl border border-[rgba(216,230,243,0.18)] bg-[#0c141d]/40 p-5">
-              <p className="text-sm font-medium text-[#f2f8fd]">
+            <div className="rounded-xl border border-[rgba(255,255,255,0.18)] bg-[#0D0D0D]/40 p-5">
+              <p className="text-sm font-medium text-[#F2F2F2]">
                 Management API unavailable on this deployment
               </p>
-              <p className="mt-2 text-sm leading-relaxed text-[#d8e6f3]">
+              <p className="mt-2 text-sm leading-relaxed text-[#F2F2F2]">
                 The owner passcode, app editing, and APK upload features require the
                 Node.js server. This static deployment can display the portfolio, but it
                 cannot store management changes or uploaded APK files.
@@ -389,11 +389,11 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
           )}
 
           {(view === 'setup' || view === 'login') && (
-            <div className="max-w-md rounded-xl border border-[rgba(216,230,243,0.18)] bg-[#0c141d]/40 p-5">
-              <p className="text-sm font-medium text-[#f2f8fd]">
+            <div className="max-w-md rounded-xl border border-[rgba(255,255,255,0.18)] bg-[#0D0D0D]/40 p-5">
+              <p className="text-sm font-medium text-[#F2F2F2]">
                 {view === 'setup' ? 'Create owner passcode' : 'Owner sign in'}
               </p>
-              <p className="mt-2 text-sm leading-relaxed text-[#d8e6f3]">
+              <p className="mt-2 text-sm leading-relaxed text-[#F2F2F2]">
                 {view === 'setup'
                   ? 'Set a passcode with at least 6 characters to protect app edits on this server.'
                   : 'Enter the owner passcode to manage app entries and APK downloads.'}
@@ -401,19 +401,19 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
 
               <div className="mt-5 space-y-4">
                 <label className="block">
-                  <span className="text-xs font-medium text-[#e5eff8]">Passcode</span>
+                  <span className="text-xs font-medium text-[#A8A8A8]">Passcode</span>
                   <input
                     type="password"
                     value={passcode}
                     onChange={(e) => setPasscode(e.target.value)}
                     autoComplete={view === 'setup' ? 'new-password' : 'current-password'}
-                    className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                    className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                   />
                 </label>
 
                 {view === 'setup' && (
                   <label className="block">
-                    <span className="text-xs font-medium text-[#e5eff8]">
+                    <span className="text-xs font-medium text-[#A8A8A8]">
                       Confirm passcode
                     </span>
                     <input
@@ -421,20 +421,20 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                       value={confirmPasscode}
                       onChange={(e) => setConfirmPasscode(e.target.value)}
                       autoComplete="new-password"
-                      className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                      className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                     />
                   </label>
                 )}
 
                 {statusMessage && (
-                  <p className="text-xs text-[#e5eff8]">{statusMessage}</p>
+                  <p className="text-xs text-[#A8A8A8]">{statusMessage}</p>
                 )}
 
                 <button
                   type="button"
                   disabled={busy}
                   onClick={() => void submitPasscode(view)}
-                  className="inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-xs font-semibold btn-accent disabled:opacity-60"
+                  className="inline-flex items-center justify-center rounded-lg px-4 py-2.5 text-xs font-medium btn-accent disabled:opacity-60"
                 >
                   {view === 'setup' ? 'Create passcode' : 'Sign in'}
                 </button>
@@ -444,13 +444,13 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
 
           {view === 'manage' && (
             <div className="grid grid-cols-1 lg:grid-cols-[280px_minmax(0,1fr)] gap-6">
-              <div className="rounded-xl border border-[rgba(216,230,243,0.18)] bg-[#0c141d]/40 p-4">
+              <div className="rounded-xl border border-[rgba(255,255,255,0.18)] bg-[#0D0D0D]/40 p-4">
                 <div className="flex items-center justify-between gap-3 mb-4">
-                  <p className="text-xs font-medium text-[#e5eff8]">App entries</p>
+                  <p className="text-xs font-medium text-[#A8A8A8]">App entries</p>
                   <button
                     type="button"
                     onClick={addDraft}
-                    className="inline-flex items-center gap-1.5 text-xs font-medium text-[#f2f8fd] hover:text-[#d8e6f3]"
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-[#F2F2F2] hover:text-[#F2F2F2]"
                   >
                     <Plus className="w-3.5 h-3.5" />
                     Add
@@ -470,14 +470,14 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                         }}
                         className={`w-full text-left rounded-lg px-3 py-3 border transition-colors ${
                           active
-                            ? 'border-[rgba(216,230,243,0.34)] bg-[rgba(216,230,243,0.1)]'
-                            : 'border-[rgba(216,230,243,0.14)] hover:border-[rgba(216,230,243,0.28)]'
+                            ? 'border-[rgba(255,255,255,0.34)] bg-[rgba(255,255,255,0.1)]'
+                            : 'border-[rgba(255,255,255,0.14)] hover:border-[rgba(255,255,255,0.28)]'
                         }`}
                       >
-                        <div className="text-[11px] text-[#d8e6f3] tabular-nums">
+                        <div className="text-[11px] text-[#F2F2F2] tabular-nums">
                           Slot {draft.slotNumber || '—'}
                         </div>
-                        <div className="mt-1 text-sm font-medium text-[#f2f8fd] truncate">
+                        <div className="mt-1 text-sm font-medium text-[#F2F2F2] truncate">
                           {draft.appName || 'Untitled app'}
                         </div>
                       </button>
@@ -489,100 +489,100 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                   type="button"
                   onClick={() => void logout()}
                   disabled={busy}
-                  className="mt-4 inline-flex items-center gap-1.5 text-xs text-[#d8e6f3] hover:text-[#f2f8fd]"
+                  className="mt-4 inline-flex items-center gap-1.5 text-xs text-[#F2F2F2] hover:text-[#F2F2F2]"
                 >
                   <LogOut className="w-3.5 h-3.5" />
                   Sign out
                 </button>
               </div>
 
-              <div className="rounded-xl border border-[rgba(216,230,243,0.18)] bg-[#0c141d]/40 p-5">
+              <div className="rounded-xl border border-[rgba(255,255,255,0.18)] bg-[#0D0D0D]/40 p-5">
                 {selectedDraft ? (
                   <div className="space-y-5">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <label className="block">
-                        <span className="text-xs font-medium text-[#e5eff8]">Slot</span>
+                        <span className="text-xs font-medium text-[#A8A8A8]">Slot</span>
                         <input
                           value={selectedDraft.slotNumber}
                           onChange={(e) => updateDraft(selectedDraft.id, {slotNumber: e.target.value})}
-                          className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                          className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                         />
                       </label>
                       <label className="block">
-                        <span className="text-xs font-medium text-[#e5eff8]">Category</span>
+                        <span className="text-xs font-medium text-[#A8A8A8]">Category</span>
                         <input
                           value={selectedDraft.category}
                           onChange={(e) => updateDraft(selectedDraft.id, {category: e.target.value})}
                           placeholder="Android · File Management"
-                          className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                          className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                         />
                       </label>
                     </div>
 
                     <label className="block">
-                      <span className="text-xs font-medium text-[#e5eff8]">App name</span>
+                      <span className="text-xs font-medium text-[#A8A8A8]">App name</span>
                       <input
                         value={selectedDraft.appName}
                         onChange={(e) => updateDraft(selectedDraft.id, {appName: e.target.value})}
-                        className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                        className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                       />
                     </label>
 
                     <label className="block">
-                      <span className="text-xs font-medium text-[#e5eff8]">Tagline</span>
+                      <span className="text-xs font-medium text-[#A8A8A8]">Tagline</span>
                       <input
                         value={selectedDraft.tagline || ''}
                         onChange={(e) => updateDraft(selectedDraft.id, {tagline: e.target.value})}
-                        className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                        className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                       />
                     </label>
 
                     <label className="block">
-                      <span className="text-xs font-medium text-[#e5eff8]">Description</span>
+                      <span className="text-xs font-medium text-[#A8A8A8]">Description</span>
                       <textarea
                         value={selectedDraft.description}
                         onChange={(e) => updateDraft(selectedDraft.id, {description: e.target.value})}
                         rows={4}
-                        className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none resize-y"
+                        className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none resize-y"
                       />
                     </label>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <label className="block">
-                        <span className="text-xs font-medium text-[#e5eff8]">Website URL</span>
+                        <span className="text-xs font-medium text-[#A8A8A8]">Website URL</span>
                         <input
                           value={selectedDraft.websiteUrl || ''}
                           onChange={(e) => updateDraft(selectedDraft.id, {websiteUrl: e.target.value})}
                           placeholder="https://..."
-                          className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                          className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                         />
                       </label>
                       <label className="block">
-                        <span className="text-xs font-medium text-[#e5eff8]">Download URL</span>
+                        <span className="text-xs font-medium text-[#A8A8A8]">Download URL</span>
                         <input
                           value={selectedDraft.downloadUrl || ''}
                           onChange={(e) => updateDraft(selectedDraft.id, {downloadUrl: e.target.value})}
                           placeholder="/uploads/apks/app.apk or https://..."
-                          className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                          className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                         />
                       </label>
                     </div>
 
                     <label className="block">
-                      <span className="text-xs font-medium text-[#e5eff8]">Project status</span>
+                      <span className="text-xs font-medium text-[#A8A8A8]">Project status</span>
                       <input
                         value={selectedDraft.projectStatus || ''}
                         onChange={(e) => updateDraft(selectedDraft.id, {projectStatus: e.target.value})}
-                        className="mt-2 w-full rounded-lg border border-[rgba(216,230,243,0.2)] bg-[#111926] px-3 py-2.5 text-sm text-[#f2f8fd] focus:border-[#d8e6f3] focus:outline-none"
+                        className="mt-2 w-full rounded-lg border border-[rgba(255,255,255,0.2)] bg-[#121212] px-3 py-2.5 text-sm text-[#F2F2F2] focus:border-[#F2F2F2] focus:outline-none"
                       />
                     </label>
 
-                    <div className="rounded-lg border border-[rgba(216,230,243,0.16)] bg-[#111926]/60 p-4">
-                      <div className="flex items-center gap-2 text-sm font-medium text-[#f2f8fd]">
-                        <Upload className="w-4 h-4 text-[#d8e6f3]" />
+                    <div className="rounded-lg border border-[rgba(255,255,255,0.16)] bg-[#121212]/60 p-4">
+                      <div className="flex items-center gap-2 text-sm font-medium text-[#F2F2F2]">
+                        <Upload className="w-4 h-4 text-[#F2F2F2]" />
                         APK upload
                       </div>
-                      <p className="mt-1 text-xs leading-relaxed text-[#d8e6f3]">
+                      <p className="mt-1 text-xs leading-relaxed text-[#F2F2F2]">
                         Upload a new APK to the Node.js server. Saving the upload updates this
                         app&apos;s download link.
                       </p>
@@ -591,7 +591,7 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                           type="file"
                           accept=".apk,application/vnd.android.package-archive"
                           onChange={(e) => setApkFile(e.target.files?.[0] || null)}
-                          className="block w-full text-xs text-[#e5eff8] file:mr-3 file:rounded-md file:border file:border-[rgba(216,230,243,0.24)] file:bg-transparent file:px-3 file:py-2 file:text-xs file:text-[#f2f8fd]"
+                          className="block w-full text-xs text-[#A8A8A8] file:mr-3 file:rounded-md file:border file:border-[rgba(255,255,255,0.24)] file:bg-transparent file:px-3 file:py-2 file:text-xs file:text-[#F2F2F2]"
                         />
                         <button
                           type="button"
@@ -608,7 +608,7 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                           href={selectedDraft.downloadUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="mt-3 inline-flex items-center gap-1.5 text-xs text-[#e5eff8] hover:text-[#f2f8fd]"
+                          className="mt-3 inline-flex items-center gap-1.5 text-xs text-[#A8A8A8] hover:text-[#F2F2F2]"
                         >
                           <Download className="w-3.5 h-3.5" />
                           Current download link
@@ -617,7 +617,7 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                     </div>
 
                     {statusMessage && (
-                      <p className="text-xs text-[#e5eff8]">{statusMessage}</p>
+                      <p className="text-xs text-[#A8A8A8]">{statusMessage}</p>
                     )}
 
                     <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -625,7 +625,7 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                         type="button"
                         disabled={busy}
                         onClick={() => void saveDraft()}
-                        className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold btn-accent disabled:opacity-60"
+                        className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-xs font-medium btn-accent disabled:opacity-60"
                       >
                         <Save className="w-3.5 h-3.5" />
                         Save app
@@ -642,7 +642,7 @@ export const ManageAppsDialog: React.FC<ManageAppsDialogProps> = ({
                     </div>
                   </div>
                 ) : (
-                  <p className="text-sm text-[#d8e6f3]">Select an app entry to edit.</p>
+                  <p className="text-sm text-[#F2F2F2]">Select an app entry to edit.</p>
                 )}
               </div>
             </div>

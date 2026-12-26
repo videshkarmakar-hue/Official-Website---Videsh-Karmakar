@@ -7,31 +7,29 @@ interface BioSectionProps {
 
 export const BioSection: React.FC<BioSectionProps> = ({profile}) => {
   return (
-    <section id="bio" className="py-16 md:py-22">
-      <div className="mx-auto max-w-[1160px] px-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
-          {/* Left Column: Editorial Heading & Vision Statement */}
+    <section id="bio" className="border-t border-[rgba(255,255,255,0.09)] py-20 md:py-28">
+      <div className="mx-auto max-w-[1200px] px-6">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
-            <p className="text-xs font-medium text-[#d8e6f3] mb-3">
-              01. Artist Profile
+            <p className="eyebrow">
+              <span className="text-[#F2F2F2]">01</span> / Artist profile
             </p>
-            <h2 className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#f2f8fd]">
+            <h2 className="mt-4 font-display text-[clamp(2.25rem,4.4vw,3.5rem)] leading-[0.98] text-[#F2F2F2]">
               Sound That Connects Emotion With Energy
             </h2>
 
-            <blockquote className="mt-6 pt-6 border-t border-[rgba(216,230,243,0.18)]">
-              <p className="font-editorial italic text-2xl leading-snug text-[#f2f8fd]">
+            <blockquote className="mt-8 border-t border-[rgba(255,255,255,0.09)] pt-6">
+              <p className="text-lg font-medium leading-snug text-[#F2F2F2] sm:text-xl">
                 {profile.visionQuote}
               </p>
-              <footer className="mt-3 text-xs text-[#d8e6f3]">
+              <footer className="eyebrow mt-3">
                 {profile.name} · {profile.roleLine}
               </footer>
             </blockquote>
           </div>
 
-          {/* Right Column: Verbatim Bio */}
-          <div className="lg:col-span-8">
-            <div className="space-y-5 max-w-[68ch] text-[15px] sm:text-base leading-[1.7] text-[#e5eff8]">
+          <div className="lg:col-span-7 lg:col-start-6">
+            <div className="max-w-[68ch] space-y-5 text-[15px] leading-[1.75] text-[#A8A8A8] sm:text-base">
               {profile.bioParagraphs.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
