@@ -273,9 +273,7 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
       id: 'app-slot-01',
       slotNumber: '01',
       appName: 'MELOFY',
-      websiteUrl: '',
-      downloadUrl:
-        'https://github.com/videshkarmakar-hue/MELOFY/releases/download/v2.0.14/MELOFY-debug-2.0.14.apk',
+      websiteUrl: 'https://melofy1.ai.studio',
       tagline: 'Music, Simplified.',
       description:
         'MELOFY is a modern music streaming experience designed for music lovers who appreciate simplicity, elegance, and uninterrupted musical enjoyment. Built as a clean alternative to Spotify and YouTube Music, it focuses on smooth navigation and a distraction-free listening environment.',
@@ -333,11 +331,9 @@ export const PORTFOLIO_DATA: ArtistPortfolioData = {
       designNote:
         'MELOFY is built around the idea of making music the center of everything — removing unnecessary complexity and embracing minimalist design for a clean, effortless listening experience.',
       installationSteps: [
-        'Click the Download APK button to download MELOFY v2.0.14 directly.',
-        'Open the downloaded MELOFY-debug-2.0.14.apk file on your Android device.',
-        'Confirm installation on your compatible Android device to get started.',
+        'Click the Official Website button to open MELOFY in your browser.',
       ],
-      updatesNote: 'Direct APK release v2.0.14 hosted via GitHub Releases.',
+      updatesNote: 'Available on the official website: https://melofy1.ai.studio',
       projectStatus:
         'MELOFY is an evolving project. New features, refinements, and updates may arrive in future releases.',
     },

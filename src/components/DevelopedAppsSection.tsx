@@ -343,7 +343,7 @@ export const DevelopedAppsSection: React.FC<DevelopedAppsSectionProps> = ({
                     className="inline-flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-[#F2F2F2] transition-colors hover:text-[#F2F2F2]"
                   >
                     <Globe className="w-3.5 h-3.5" />
-                    <span>Visit Website</span>
+                    <span>Official Website</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 ) : slot.isPopulated && slot.downloadUrl ? (
@@ -648,7 +648,7 @@ export const DevelopedAppsSection: React.FC<DevelopedAppsSectionProps> = ({
                       className="btn-pill whitespace-nowrap shrink-0"
                     >
                       <Globe className="w-3.5 h-3.5" />
-                      <span>Open Website</span>
+                      <span>Official Website</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </a>
                   ) : (
